@@ -1,5 +1,6 @@
 "use client";
 
+import { Check, ChevronDown, Plus, X } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { FAQS, PRICING_PLANS, SERVICES, STATS } from "@/lib/data";
@@ -43,28 +44,17 @@ function ServiceRow({
           </div>
         </div>
 
-        <svg
+        <ChevronDown
           className={`ml-4 h-6 w-6 shrink-0 text-white/80 transition-transform duration-300 ease-out ${isOpen ? "rotate-180" : ""
             }`}
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="2"
-        >
-          <path
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            d="M6 9l6 6 6-6"
-          />
-        </svg>
+        />
       </button>
 
       <div
-        className={`grid transition-[grid-template-rows,opacity] ${
-          isOpen
-            ? "grid-rows-[1fr] opacity-100 duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]"
-            : "grid-rows-[0fr] opacity-0 duration-200 ease-in-out"
-        }`}
+        className={`grid transition-[grid-template-rows,opacity] ${isOpen
+          ? "grid-rows-[1fr] opacity-100 duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]"
+          : "grid-rows-[0fr] opacity-0 duration-200 ease-in-out"
+          }`}
       >
         <div className="min-h-0 overflow-hidden">
           <div className="border-t border-[#161616] flex flex-col gap-6 pb-8 pt-8 pl-[88px] sm:flex-row sm:items-center sm:gap-8 sm:pl-[116px]">
@@ -79,29 +69,17 @@ function ServiceRow({
                 className="h-[160px] w-full object-cover"
               />
             </div>
-          <ul className="space-y-3">
-            {service.checklist.map((item) => (
-              <li
-                key={item}
-                className="flex items-center gap-3 font-display text-[11px] sm:text-xs uppercase tracking-[0.06em] text-white/75"
-              >
-                <svg
-                  className="h-3.5 w-3.5 shrink-0 text-white"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2.2"
+            <ul className="space-y-3">
+              {service.checklist.map((item) => (
+                <li
+                  key={item}
+                  className="flex items-center gap-3 font-display text-[11px] sm:text-xs uppercase tracking-[0.06em] text-white/75"
                 >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    d="M5 13l4 4L19 7"
-                  />
-                </svg>
-                <span>{item}</span>
-              </li>
-            ))}
-          </ul>
+                  <Check className="h-3.5 w-3.5 shrink-0 text-white" strokeWidth={2.2} />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </div>
@@ -175,22 +153,28 @@ export function StatsGrid() {
   return (
     <div
       ref={ref}
-      className="grid grid-cols-2 gap-6 py-12 lg:grid-cols-4 lg:gap-8"
+      className="relative z-20 mt-14 overflow-hidden border-y border-[#161616] bg-black py-10 sm:mt-16 sm:py-12"
     >
-      {STATS.map((stat, idx) => (
-        <div
-          key={stat.label}
-          className="rounded-2xl border border-white/[0.08] bg-[#0f0f0f] p-6 sm:p-8"
-        >
-          <div className="font-display text-5xl sm:text-6xl lg:text-7xl font-semibold tracking-tight text-white tabular-nums">
-            {counts[idx]}
-            <span className="text-[#ff462e]">{stat.suffix}</span>
+      <div
+        aria-hidden="true"
+        className="bg-noise-pattern pointer-events-none absolute inset-0 opacity-[0.06] will-change-transform"
+      />
+      <div className="relative z-10 grid grid-cols-2 gap-6 lg:grid-cols-4 lg:gap-8">
+        {STATS.map((stat, idx) => (
+          <div
+            key={stat.label}
+            className="rounded-2xl border border-[#161616] bg-[#0f0f0f] p-6 sm:p-8 text-center"
+          >
+            <div className="font-display text-5xl sm:text-6xl lg:text-7xl font-semibold tracking-tight text-white tabular-nums">
+              {counts[idx]}
+              <span className="text-[#ff462e]">{stat.suffix}</span>
+            </div>
+            <p className="mt-3 text-xs sm:text-sm uppercase tracking-[0.06em] text-white/60">
+              {stat.label}
+            </p>
           </div>
-          <p className="mt-3 text-xs sm:text-sm uppercase tracking-[0.06em] text-white/60">
-            {stat.label}
-          </p>
-        </div>
-      ))}
+        ))}
+      </div>
     </div>
   );
 }
@@ -260,7 +244,7 @@ export function PricingSection() {
       {/* Monthly / Annual Toggle */}
       <div className="mt-8 flex items-center justify-center gap-4">
         <span
-          className={`text-xs font-semibold uppercase tracking-wider ${!annual ? "text-white" : "text-white/50"
+          className={`font-display text-[11px] font-semibold uppercase tracking-[0.06em] ${!annual ? "text-white" : "text-white/50"
             }`}
         >
           Monthly
@@ -269,15 +253,15 @@ export function PricingSection() {
           type="button"
           onClick={() => setAnnual((prev) => !prev)}
           aria-label="Toggle billing frequency"
-          className="relative h-7 w-14 rounded-full border border-white/20 bg-[#161616] p-1 transition-colors cursor-pointer"
+          className="relative h-7 w-13 rounded-full border border-white/15 bg-[#1a1a1a] p-1 transition-colors cursor-pointer"
         >
           <span
-            className={`block h-5 w-5 rounded-full bg-white transition-transform duration-300 ${annual ? "translate-x-7 bg-[#ff462e]" : "translate-x-0"
+            className={`block h-5 w-5 rounded-full bg-white transition-transform duration-300 ${annual ? "translate-x-6" : "translate-x-0"
               }`}
           />
         </button>
         <span
-          className={`text-xs font-semibold uppercase tracking-wider ${annual ? "text-white" : "text-white/50"
+          className={`font-display text-[11px] font-semibold uppercase tracking-[0.06em] ${annual ? "text-white" : "text-white/50"
             }`}
         >
           Annual
@@ -285,67 +269,83 @@ export function PricingSection() {
       </div>
 
       {/* Pricing Cards */}
-      <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-3">
+      <div className="relative z-20 mt-14 grid grid-cols-1 gap-6 lg:grid-cols-3">
         {PRICING_PLANS.map((plan) => {
           const price = annual ? plan.annual : plan.monthly;
           return (
             <div
               key={plan.name}
-              className={`relative flex flex-col justify-between rounded-2xl border p-7 sm:p-8 transition-colors ${plan.pro
-                ? "border-white/30 bg-[#161616]"
-                : "border-white/[0.08] bg-[#0f0f0f]"
-                }`}
+              className="flex flex-col justify-between rounded-2xl border border-[#161616] bg-[#0a0a0a] p-5 sm:p-6"
             >
               <div>
+                {/* Top: Price + Circle + Button */}
                 <div className="flex items-center justify-between">
-                  <h3 className="font-display text-xl font-medium text-white">
+                  <div className="flex items-baseline gap-1.5">
+                    <span className="font-display text-3xl sm:text-[34px] font-semibold text-white tabular-nums">
+                      ${price}
+                    </span>
+                    <span className="font-display text-[11px] uppercase tracking-[0.06em] text-white/45">
+                      /MONTH
+                    </span>
+                  </div>
+
+                  <Link
+                    href="/contact"
+                    aria-label={`Select ${plan.name}`}
+                    className="flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-[#161616] text-white/80 transition-all duration-300 hover:rotate-90 hover:bg-white hover:text-black"
+                  >
+                    <Plus className="h-5 w-5" strokeWidth={2} />
+                  </Link>
+                </div>
+
+                {/* Plan Title + PRO badge */}
+                <div className="mt-7 flex items-center gap-3 pb-5 border-b border-[#161616]">
+                  <h3 className="font-display text-base sm:text-lg font-semibold uppercase tracking-tight text-white">
                     {plan.name}
                   </h3>
                   {plan.pro && (
-                    <span className="rounded-full bg-[#ff462e] px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-white">
+                    <span className="rounded-full bg-white px-3 py-1 font-display text-[11px] font-bold uppercase tracking-wider text-black">
                       PRO
                     </span>
                   )}
                 </div>
 
-                <div className="mt-6 flex items-baseline gap-1.5">
-                  <span className="font-display text-4xl sm:text-5xl font-semibold text-white tabular-nums">
-                    ${price}
-                  </span>
-                  <span className="text-sm text-white/50">/month</span>
-                </div>
-
-                <p className="mt-4 text-sm leading-relaxed text-white/60">
+                <p className="mt-5 text-xs sm:text-sm leading-relaxed text-white/55">
                   {plan.description}
                 </p>
 
-                <div className="mt-8 border-t border-white/[0.08] pt-6">
-                  <p className="text-xs font-semibold uppercase tracking-wider text-white/80">
-                    What’s included
-                  </p>
-                  <ul className="mt-4 space-y-3">
-                    {plan.features.map((feat) => (
-                      <li
-                        key={feat}
-                        className="flex items-center gap-3 text-sm text-white/70"
-                      >
-                        <span className="h-1.5 w-1.5 rounded-full bg-[#ff462e]" />
-                        <span>{feat}</span>
-                      </li>
-                    ))}
-                  </ul>
+                {/* Inner What's Included Box */}
+                <div className="relative mt-6 overflow-hidden rounded-xl border border-[#161616] bg-[#050505] p-5">
+                  <div
+                    aria-hidden="true"
+                    className="bg-noise-pattern pointer-events-none absolute inset-0 opacity-[0.025]"
+                  />
+                  <div className="relative z-10">
+                    <p className="font-display text-base sm:text-lg font-medium text-white">
+                      What’s included
+                    </p>
+                    <ul className="mt-4 space-y-3">
+                      {plan.features.map((feat, fIdx) => {
+                        const included = fIdx < plan.includedCount;
+                        return (
+                          <li
+                            key={feat}
+                            className={`flex items-center gap-3 font-display text-xs sm:text-[13px] uppercase tracking-[0.06em] ${included ? "text-white/75" : "text-white/25"
+                              }`}
+                          >
+                            {included ? (
+                              <Check className="h-3.5 w-3.5 shrink-0 text-white" strokeWidth={2.2} />
+                            ) : (
+                              <X className="h-3.5 w-3.5 shrink-0 text-[#8a2620]" strokeWidth={2.2} />
+                            )}
+                            <span>{feat}</span>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </div>
                 </div>
               </div>
-
-              <Link
-                href="/contact"
-                className={`mt-8 inline-flex w-full items-center justify-center rounded-full py-3.5 text-xs font-semibold uppercase tracking-[0.08em] transition-all ${plan.pro
-                  ? "bg-white text-black hover:bg-[#ff462e] hover:text-white"
-                  : "border border-white/30 text-white hover:bg-white hover:text-black"
-                  }`}
-              >
-                Get Started
-              </Link>
             </div>
           );
         })}

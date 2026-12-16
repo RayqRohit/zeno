@@ -1,3 +1,4 @@
+import { ArrowRight, BadgeCheck, Globe, MapPin } from "lucide-react";
 import Link from "next/link";
 import Footer from "@/components/Footer";
 import GridLines from "@/components/GridLines";
@@ -14,6 +15,7 @@ import {
   APPROACH_PHASES,
   AWARDS,
   BRAND_LOGOS,
+  EXPERIENCE_SLIDER_IMAGES,
   EXPERIENCES,
   PROJECTS,
   STACK_TOOLS,
@@ -56,20 +58,7 @@ export default function Home() {
             <div className="relative mx-auto flex flex-col items-center justify-between gap-8 sm:flex-row sm:px-10 lg:px-16">
               {/* Location */}
               <div className="flex flex-col items-center text-center">
-                <svg
-                  className="mb-3 h-7 w-7 text-[#14c700]"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.8"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    d="M12 21s-6-5.686-6-10a6 6 0 1112 0c0 4.314-6 10-6 10z"
-                  />
-                  <circle cx="12" cy="11" r="2.2" />
-                </svg>
+                <MapPin className="mb-3 h-7 w-7 text-[#14c700]" strokeWidth={1.8} />
                 <p className="font-display text-[12px] font-medium uppercase leading-[15px] tracking-[0.8px] text-white">
                   BASED IN LOS ANGELES,
                 </p>
@@ -80,17 +69,7 @@ export default function Home() {
 
               {/* Availability (dead center on the middle vertical line) */}
               <div className="flex flex-col items-center text-center sm:absolute sm:left-1/2 sm:-translate-x-1/2">
-                <svg
-                  className="mb-3 h-7 w-7 text-white"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.5"
-                >
-                  <circle cx="12" cy="12" r="9" />
-                  <ellipse cx="12" cy="12" rx="4" ry="9" />
-                  <path d="M3.6 9h16.8M3.6 15h16.8" />
-                </svg>
+                <Globe className="mb-3 h-7 w-7 text-white" strokeWidth={1.5} />
                 <p className="font-display text-[12px] font-medium uppercase leading-[15px] tracking-[0.8px] text-white">
                   AVAILABLE ALL AROUND
                 </p>
@@ -101,19 +80,7 @@ export default function Home() {
 
               {/* Role */}
               <div className="flex flex-col items-center text-center">
-                <svg
-                  className="mb-3 h-7 w-7 text-[#009dff]"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.8"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
-                  />
-                </svg>
+                <BadgeCheck className="mb-3 h-7 w-7 text-[#009dff]" strokeWidth={1.8} />
                 <p className="font-display text-[12px] font-medium uppercase leading-[15px] tracking-[0.8px] text-white">
                   DIGITAL DESIGNER
                 </p>
@@ -324,19 +291,10 @@ export default function Home() {
                         </p>
                       </div>
                     </div>
-                    <svg
+                    <ArrowRight
                       className="mt-1 h-5 w-5 text-white transition-transform duration-300 group-hover:translate-x-1"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.8"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        d="M5 12h14m-6-6l6 6-6 6"
-                      />
-                    </svg>
+                      strokeWidth={1.8}
+                    />
                   </div>
                 </Link>
               );
@@ -400,59 +358,115 @@ export default function Home() {
           <div className="lg:ml-auto lg:w-[60%]">
             <ServicesAccordion />
           </div>
-        </section>
 
-        {/* ==================== MY VISION GALLERY ==================== */}
-        <section className="py-12 sm:py-20">
-          <div className="flex flex-col items-center justify-between gap-6 sm:flex-row">
-            <h2 className="font-display text-4xl sm:text-5xl font-semibold tracking-tight text-white">
-              My Vision
-            </h2>
-            <div className="overflow-hidden rounded-xl border border-white/10 bg-[#161616] px-4 py-2">
-              <img
-                src="https://framerusercontent.com/images/gPqr7rZSe49I2LnZy4JermGDfw.jpg"
-                alt="Greyola Signature"
-                className="h-14 w-auto object-contain"
-              />
-            </div>
-          </div>
-
-          <div className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
-            {VISION_IMAGES.map((src, idx) => (
-              <div
-                key={idx}
-                className="overflow-hidden rounded-xl border border-white/[0.08] bg-[#161616]"
-              >
-                <img
-                  src={src}
-                  alt={`Vision ${idx + 1}`}
-                  className="h-56 sm:h-64 w-full object-cover transition-transform duration-500 hover:scale-105"
-                />
-              </div>
-            ))}
+          <div className="mt-16 sm:mt-24 overflow-hidden rounded-2xl border border-white/[0.08] bg-[#161616]">
+            <img
+              src="https://framerusercontent.com/images/QDcJB2OLe3UAxM2RM7hyw8eeCo.jpg"
+              alt="Greyola Portrait"
+              className="h-[460px] sm:h-[620px] lg:h-[740px] w-full object-cover object-[50%_24%]"
+            />
           </div>
         </section>
 
         {/* ==================== 05 // VOICE OF GREY ==================== */}
-        <section className="py-12 sm:py-20">
+        <section className="py-12 sm:py-24">
           <SectionHeader
             index="05"
             label="//Voice Of Grey"
             tag="Since 2000"
           />
 
-          <h2 className="mt-12 font-display text-3xl sm:text-5xl lg:text-6xl font-medium leading-[1.12] tracking-tight text-white max-w-5xl">
-            A Los Angeles-based independent creative, specializing in helping
-            businesses and individuals turn their ideas into impactful
-            development and design solutions.
-          </h2>
+          <div className="relative mt-20 sm:mt-28">
+            {/* Sticky Centered Statement & Signature */}
+            <div className="sticky top-32 z-0 mx-auto max-w-6xl text-center py-12">
+              <h2 className="font-display text-2xl sm:text-4xl lg:text-[42px] font-semibold uppercase leading-[1.15] tracking-[-0.02em] text-white">
+                A LOS ANGELES-BASED INDEPENDENT CREATIVE, SPECIALIZING IN
+                HELPING BUSINESSES AND INDIVIDUALS TURN THEIR IDEAS INTO
+                IMPACTFUL DEVELOPMENT AND DESIGN SOLUTIONS.
+              </h2>
 
-          <div className="mt-10 overflow-hidden rounded-2xl border border-white/[0.08] bg-[#161616]">
-            <img
-              src="https://framerusercontent.com/images/edesi3zrngnOaaFS0ZO0deHO8W0.jpg"
-              alt="Voice of Grey"
-              className="h-[360px] sm:h-[520px] w-full object-cover"
-            />
+              {/* Handwritten Signature */}
+              <div className="mt-8 flex justify-center">
+                <svg
+                  width="120"
+                  height="42"
+                  viewBox="0 0 140 50"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-label="Signature"
+                  className="text-white/90"
+                >
+                  <path
+                    d="M12 38C16 24 22 10 25 10C28 10 24 30 27 32C30 34 38 14 42 14C46 14 41 33 46 33C51 33 56 24 61 24C65 24 63 31 68 31C73 31 76 23 81 23C85 23 83 31 89 31C95 31 102 15 106 12C109 10 105 30 110 31C115 32 122 13 126 12C129 11 124 30 130 30M18 42C45 39 95 37 132 38"
+                    stroke="currentColor"
+                    strokeWidth="2.2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </div>
+            </div>
+
+            {/* Staggered Floating Gallery Images Scrolling Upward Over Text (Exact 1&2, 3, 4&5, 6 layout) */}
+            <div className="relative z-10 mx-auto mt-16 max-w-6xl space-y-28 sm:mt-24 sm:px-10 lg:px-16 sm:space-y-44 pb-20">
+              {/* Row 1: 1 & 2 */}
+              <div className="flex items-start justify-between gap-6">
+                <div className="mt-10 w-[45%] sm:mt-20 sm:w-[270px] overflow-hidden rounded-xl">
+                  <img
+                    src={VISION_IMAGES[0]}
+                    alt="Vision 1"
+                    className="block h-[160px] sm:h-[200px] w-full object-cover"
+                  />
+                </div>
+                <div className="w-[45%] sm:w-[264px] overflow-hidden rounded-xl">
+                  <img
+                    src={VISION_IMAGES[1]}
+                    alt="Vision 2"
+                    className="block h-[220px] sm:h-[295px] w-full object-cover"
+                  />
+                </div>
+              </div>
+
+              {/* Row 2: 3 */}
+              <div className="flex justify-center">
+                <div className="w-[60%] sm:w-[264px] overflow-hidden rounded-xl">
+                  <img
+                    src={VISION_IMAGES[2]}
+                    alt="Vision 3"
+                    className="block w-full h-auto"
+                  />
+                </div>
+              </div>
+
+              {/* Row 3: 4 & 5 */}
+              <div className="flex items-end justify-between gap-6">
+                <div className="w-[52%] sm:w-[399px] overflow-hidden rounded-xl">
+                  <img
+                    src={VISION_IMAGES[3]}
+                    alt="Vision 4"
+                    className="block w-full h-auto"
+                  />
+                </div>
+                <div className="w-[42%] sm:w-[264px] overflow-hidden rounded-xl">
+                  <img
+                    src={VISION_IMAGES[4]}
+                    alt="Vision 5"
+                    className="block w-full h-auto"
+                  />
+                </div>
+              </div>
+
+              {/* Row 4: 6 */}
+              <div className="flex justify-center">
+                <div className="w-[82%] sm:w-[504px] overflow-hidden rounded-xl">
+                  <img
+                    src={VISION_IMAGES[5]}
+                    alt="Vision 6"
+                    className="block w-full h-auto"
+                  />
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -463,72 +477,158 @@ export default function Home() {
         </section>
 
         {/* ==================== 07 // EXPERIENCE ==================== */}
-        <section className="py-12 sm:py-20">
+        <section className="pt-12 pb-10 sm:pt-24 sm:pb-16">
           <SectionHeader
             index="07"
             label="//Experience"
             tag="2013 - Present"
           />
 
-          <h2 className="mt-12 mb-10 font-display text-4xl sm:text-6xl font-semibold uppercase tracking-tight text-white">
-            EXPERIENCE
-          </h2>
+          <div className="mt-20 grid grid-cols-1 gap-10 lg:grid-cols-12 sm:mt-24">
+            <div className="lg:col-span-5">
+              <h2 className="sticky top-28 font-display text-2xl sm:text-3xl font-semibold uppercase tracking-tight text-white">
+                EXPERIENCE
+              </h2>
+            </div>
 
-          <div className="divide-y divide-white/[0.08] border-y border-white/[0.08]">
-            {EXPERIENCES.map((exp) => (
+            <div className="lg:col-span-7 relative z-20 overflow-hidden bg-black">
               <div
-                key={exp.company}
-                className="grid grid-cols-1 gap-4 py-7 md:grid-cols-12 md:items-center"
-              >
-                <div className="md:col-span-4">
-                  <h3 className="font-display text-xl sm:text-2xl font-medium text-white">
-                    {exp.company}
-                  </h3>
-                  <p className="mt-1 text-xs uppercase tracking-wider text-white/50">
-                    {exp.role}
-                  </p>
-                </div>
-                <div className="md:col-span-2 text-xs font-medium uppercase tracking-wider text-[#ff462e]">
-                  {exp.period}
-                </div>
-                <p className="md:col-span-6 text-sm leading-relaxed text-white/60">
-                  {exp.description}
-                </p>
+                aria-hidden="true"
+                className="bg-noise-pattern pointer-events-none absolute inset-0 opacity-[0.06] will-change-transform"
+              />
+              <div className="relative z-10 divide-y divide-[#161616] border-y border-[#161616]">
+                {EXPERIENCES.map((exp) => (
+                  <div key={exp.company} className="py-10">
+                    <div className="flex items-baseline justify-between gap-4">
+                      <h3 className="font-display text-xl sm:text-2xl font-semibold uppercase tracking-tight text-white">
+                        {exp.company}
+                      </h3>
+                      <span className="font-display text-xs font-medium uppercase tracking-[0.06em] text-white/50 tabular-nums shrink-0">
+                        {exp.period}
+                      </span>
+                    </div>
+                    <p className="mt-2 font-display text-[11px] font-semibold uppercase tracking-[0.06em] text-white/80">
+                      {exp.role}
+                    </p>
+                    <p className="mt-4 max-w-lg text-sm sm:text-base leading-relaxed text-white/55">
+                      {exp.description}
+                    </p>
+                  </div>
+                ))}
               </div>
-            ))}
+            </div>
+          </div>
+
+          {/* Experience Photo Slider */}
+          <div className="relative z-20 mt-20 overflow-hidden border-y border-[#161616] bg-black py-10 sm:mt-24 sm:py-12">
+            <div
+              aria-hidden="true"
+              className="bg-noise-pattern pointer-events-none absolute inset-0 opacity-[0.06] will-change-transform"
+            />
+            <div
+              className="relative z-10 overflow-hidden"
+              style={{
+                maskImage:
+                  "linear-gradient(to right, transparent, black 8%, black 92%, transparent)",
+                WebkitMaskImage:
+                  "linear-gradient(to right, transparent, black 8%, black 92%, transparent)",
+              }}
+            >
+              <div className="animate-marquee flex items-center gap-5">
+                {[
+                  ...EXPERIENCE_SLIDER_IMAGES,
+                  ...EXPERIENCE_SLIDER_IMAGES,
+                  ...EXPERIENCE_SLIDER_IMAGES,
+                ].map((src, idx) => (
+                  <div
+                    key={idx}
+                    className="h-[200px] w-[300px] shrink-0 overflow-hidden rounded-xl bg-[#161616] sm:h-[230px] sm:w-[350px]"
+                  >
+                    <img
+                      src={src}
+                      alt={`Experience highlight ${idx + 1}`}
+                      className="h-full w-full object-cover"
+                    />
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
         </section>
 
         {/* ==================== 08 // AWARDS ==================== */}
-        <section className="py-12 sm:py-20">
+        <section className="pt-10 pb-12 sm:pt-14 sm:pb-24">
           <SectionHeader index="08" label="//Awards" tag="Recognition" />
 
-          <h2 className="mt-12 mb-10 font-display text-4xl sm:text-6xl font-semibold uppercase tracking-tight text-white">
-            AWARDS
-          </h2>
+          <div className="mt-20 grid grid-cols-1 gap-10 lg:grid-cols-12 sm:mt-24">
+            <div className="lg:col-span-5">
+              <h2 className="sticky top-28 font-display text-2xl sm:text-3xl font-semibold uppercase tracking-tight text-white">
+                AWARDS
+              </h2>
+            </div>
 
-          <div className="divide-y divide-white/[0.08] border-y border-white/[0.08]">
-            {AWARDS.map((award) => (
+            <div className="lg:col-span-7 relative z-20 overflow-hidden bg-black">
               <div
-                key={award.org}
-                className="grid grid-cols-1 gap-4 py-7 md:grid-cols-12 md:items-center"
-              >
-                <div className="md:col-span-4">
-                  <h3 className="font-display text-xl sm:text-2xl font-medium text-white">
-                    {award.org}
-                  </h3>
-                  <p className="mt-1 text-xs uppercase tracking-wider text-white/50">
-                    {award.title}
-                  </p>
-                </div>
-                <div className="md:col-span-2 text-xs font-medium uppercase tracking-wider text-[#ff462e] tabular-nums">
-                  {award.year}
-                </div>
-                <p className="md:col-span-6 text-sm leading-relaxed text-white/60">
-                  {award.description}
-                </p>
+                aria-hidden="true"
+                className="bg-noise-pattern pointer-events-none absolute inset-0 opacity-[0.06] will-change-transform"
+              />
+              <div className="relative z-10 divide-y divide-[#161616] border-y border-[#161616]">
+                {AWARDS.map((award) => (
+                  <div key={award.org} className="py-10">
+                    <div className="flex items-baseline justify-between gap-4">
+                      <h3 className="font-display text-xl sm:text-2xl font-semibold uppercase tracking-tight text-white">
+                        {award.org}
+                      </h3>
+                      <span className="font-display text-xs font-medium uppercase tracking-[0.06em] text-white/50 tabular-nums shrink-0">
+                        {award.year}
+                      </span>
+                    </div>
+                    <p className="mt-2 font-display text-[11px] font-semibold uppercase tracking-[0.06em] text-white/80">
+                      {award.title}
+                    </p>
+                    <p className="mt-4 max-w-lg text-sm sm:text-base leading-relaxed text-white/55">
+                      {award.description}
+                    </p>
+                  </div>
+                ))}
               </div>
-            ))}
+            </div>
+          </div>
+
+          {/* Experience Photo Slider */}
+          <div className="relative z-20 mt-20 overflow-hidden border-y border-[#161616] bg-black py-10 sm:mt-24 sm:py-12">
+            <div
+              aria-hidden="true"
+              className="bg-noise-pattern pointer-events-none absolute inset-0 opacity-[0.06] will-change-transform"
+            />
+            <div
+              className="relative z-10 overflow-hidden"
+              style={{
+                maskImage:
+                  "linear-gradient(to right, transparent, black 8%, black 92%, transparent)",
+                WebkitMaskImage:
+                  "linear-gradient(to right, transparent, black 8%, black 92%, transparent)",
+              }}
+            >
+              <div className="animate-marquee flex items-center gap-5">
+                {[
+                  ...EXPERIENCE_SLIDER_IMAGES,
+                  ...EXPERIENCE_SLIDER_IMAGES,
+                  ...EXPERIENCE_SLIDER_IMAGES,
+                ].map((src, idx) => (
+                  <div
+                    key={idx}
+                    className="h-[200px] w-[300px] shrink-0 overflow-hidden rounded-xl bg-[#161616] sm:h-[230px] sm:w-[350px]"
+                  >
+                    <img
+                      src={src}
+                      alt={`Experience highlight ${idx + 1}`}
+                      className="h-full w-full object-cover"
+                    />
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
         </section>
 
@@ -536,101 +636,121 @@ export default function Home() {
         <section className="py-12 sm:py-20">
           <SectionHeader index="09" label="//Pricing" tag="Best Plans" />
 
-          <div className="mt-12 text-center">
-            <h2 className="font-display text-4xl sm:text-6xl lg:text-7xl font-semibold uppercase tracking-tight text-white">
+          <div className="mt-14 text-center">
+            <h2 className="font-display text-3xl sm:text-5xl lg:text-[52px] font-semibold uppercase leading-[1.0] tracking-[-0.02em] text-white">
               BIG OR SMALL?
               <br />
-              <span className="text-white/60">i HAVE A PLAN.</span>
+              I HAVE A PLAN.
             </h2>
           </div>
 
           <PricingSection />
+
+          <div className="mt-16 sm:mt-24 overflow-hidden rounded-2xl border border-[#161616] bg-[#161616]">
+            <img
+              src="https://framerusercontent.com/images/edesi3zrngnOaaFS0ZO0deHO8W0.jpg"
+              alt="Greyola Portrait"
+              className="h-[460px] sm:h-[620px] lg:h-[740px] w-full object-cover object-[50%_24%]"
+            />
+          </div>
         </section>
 
         {/* ==================== 010 // STACK & TOOLS ==================== */}
-        <section className="py-12 sm:py-20">
+        <section className="py-12 sm:py-24">
           <SectionHeader index="010" label="//Title" tag="Sub Title" />
 
-          <h2 className="mt-12 mb-10 font-display text-4xl sm:text-6xl font-semibold tracking-tight text-white">
-            Stack &amp; Tools
-          </h2>
+          <div className="mt-20 grid grid-cols-1 gap-10 lg:grid-cols-12 sm:mt-24">
+            <div className="lg:col-span-5">
+              <h2 className="sticky top-28 font-display text-2xl sm:text-3xl font-semibold uppercase tracking-tight text-white">
+                STACK &amp; TOOLS
+              </h2>
+            </div>
 
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {STACK_TOOLS.map((tool) => (
+            <div className="lg:col-span-7 relative z-20 overflow-hidden bg-black">
               <div
-                key={tool.name}
-                className="flex flex-col justify-between rounded-2xl border border-white/[0.08] bg-[#0f0f0f] p-6"
-              >
-                <div>
-                  <div className="overflow-hidden rounded-xl bg-[#161616]">
-                    <img
-                      src={tool.image}
-                      alt={tool.name}
-                      className="h-44 w-full object-cover"
-                    />
-                  </div>
-                  <div className="mt-5 flex items-baseline justify-between">
-                    <div>
-                      <h3 className="font-display text-xl font-medium text-white">
-                        {tool.name}
-                      </h3>
-                      <p className="text-xs uppercase tracking-wider text-white/50">
+                aria-hidden="true"
+                className="bg-noise-pattern pointer-events-none absolute inset-0 opacity-[0.06] will-change-transform"
+              />
+              <div className="relative z-10 divide-y divide-[#161616] border-y border-[#161616]">
+                {STACK_TOOLS.map((tool) => (
+                  <div key={tool.name} className="py-10">
+                    <h3 className="font-display text-xl sm:text-2xl font-semibold uppercase tracking-tight text-white">
+                      {tool.name}
+                    </h3>
+                    <div className="mt-2 flex items-baseline justify-between gap-4">
+                      <p className="font-display text-[11px] font-semibold uppercase tracking-[0.06em] text-white/80">
                         {tool.role}
                       </p>
+                      <span className="font-display text-xs font-medium uppercase tracking-[0.06em] text-white/50 tabular-nums shrink-0">
+                        {tool.metric}
+                      </span>
                     </div>
-                    <span className="font-display text-2xl font-semibold text-[#ff462e]">
-                      {tool.metric}
-                    </span>
+                    <p className="mt-4 max-w-lg text-sm sm:text-base leading-relaxed text-white/55">
+                      {tool.description}
+                    </p>
                   </div>
-                  <p className="mt-4 text-xs leading-relaxed text-white/60">
-                    {tool.description}
-                  </p>
-                </div>
+                ))}
               </div>
-            ))}
+            </div>
           </div>
         </section>
 
         {/* ==================== 011 // TESTIMONIALS ==================== */}
-        <section className="py-12 sm:py-20">
+        <section className="py-12 sm:py-24">
           <SectionHeader index="011" label="//Testimonial" tag="Voices" />
 
-          <h2 className="mt-12 mb-10 font-display text-4xl sm:text-6xl font-semibold tracking-tight text-white">
+          <h2 className="mt-14 mb-12 text-center font-display text-2xl sm:text-4xl lg:text-[42px] font-semibold uppercase leading-[1.08] tracking-[-0.02em] text-white">
             Trusted By
             <br />
             International Brands
           </h2>
 
-          <div className="space-y-6 overflow-hidden py-4">
+          <div
+            className="space-y-6 overflow-hidden py-4"
+            style={{
+              maskImage:
+                "linear-gradient(to right, transparent, black 8%, black 92%, transparent)",
+              WebkitMaskImage:
+                "linear-gradient(to right, transparent, black 8%, black 92%, transparent)",
+            }}
+          >
             <div className="animate-marquee-slow flex gap-6">
               {[...TESTIMONIALS, ...TESTIMONIALS].map((t, idx) => (
                 <div
                   key={`t1-${idx}`}
-                  className="w-[340px] sm:w-[400px] shrink-0 rounded-2xl border border-white/[0.08] bg-[#0f0f0f] p-6 sm:p-7"
+                  className="w-[420px] sm:w-[540px] shrink-0 rounded-2xl border border-[#161616] bg-[#0a0a0a] p-6 sm:p-7"
                 >
                   <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-3.5">
+                    <div className="flex items-center gap-4">
                       <img
                         src={t.avatar}
                         alt={t.name}
-                        className="h-12 w-12 rounded-full object-cover"
+                        className="h-16 w-16 rounded-lg object-cover"
                       />
                       <div>
-                        <h4 className="font-display text-sm font-medium text-white">
+                        <h4 className="font-display text-lg font-semibold uppercase tracking-tight text-white">
                           {t.name}
                         </h4>
-                        <p className="text-[11px] text-white/50">{t.role}</p>
+                        <p className="mt-0.5 font-display text-xs uppercase tracking-[0.06em] text-white/45">
+                          {t.role}
+                        </p>
                       </div>
                     </div>
                     <img
                       src={t.logo}
                       alt=""
-                      className="h-6 w-auto opacity-80"
+                      className="h-10 w-auto opacity-90"
                     />
                   </div>
-                  <p className="mt-5 text-sm leading-relaxed text-white/75">
-                    {t.quote}
-                  </p>
+                  <div className="relative mt-5 overflow-hidden rounded-xl border border-[#161616] bg-[#050505] p-6">
+                    <div
+                      aria-hidden="true"
+                      className="bg-noise-pattern pointer-events-none absolute inset-0 opacity-[0.025]"
+                    />
+                    <p className="relative z-10 font-display text-lg sm:text-xl font-semibold uppercase leading-[1.4] text-white">
+                      {t.quote}
+                    </p>
+                  </div>
                 </div>
               ))}
             </div>
@@ -640,31 +760,39 @@ export default function Home() {
                 (t, idx) => (
                   <div
                     key={`t2-${idx}`}
-                    className="w-[340px] sm:w-[400px] shrink-0 rounded-2xl border border-white/[0.08] bg-[#0f0f0f] p-6 sm:p-7"
+                    className="w-[420px] sm:w-[540px] shrink-0 rounded-2xl border border-[#161616] bg-[#0a0a0a] p-6 sm:p-7"
                   >
                     <div className="flex items-center justify-between">
-                      <div className="flex items-center gap-3.5">
+                      <div className="flex items-center gap-4">
                         <img
                           src={t.avatar}
                           alt={t.name}
-                          className="h-12 w-12 rounded-full object-cover"
+                          className="h-16 w-16 rounded-lg object-cover"
                         />
                         <div>
-                          <h4 className="font-display text-sm font-medium text-white">
+                          <h4 className="font-display text-lg font-semibold uppercase tracking-tight text-white">
                             {t.name}
                           </h4>
-                          <p className="text-[11px] text-white/50">{t.role}</p>
+                          <p className="mt-0.5 font-display text-xs uppercase tracking-[0.06em] text-white/45">
+                            {t.role}
+                          </p>
                         </div>
                       </div>
                       <img
                         src={t.logo}
                         alt=""
-                        className="h-6 w-auto opacity-80"
+                        className="h-10 w-auto opacity-90"
                       />
                     </div>
-                    <p className="mt-5 text-sm leading-relaxed text-white/75">
-                      {t.quote}
-                    </p>
+                    <div className="relative mt-5 overflow-hidden rounded-xl border border-[#161616] bg-[#050505] p-6">
+                      <div
+                        aria-hidden="true"
+                        className="bg-noise-pattern pointer-events-none absolute inset-0 opacity-[0.025]"
+                      />
+                      <p className="relative z-10 font-display text-lg sm:text-xl font-semibold uppercase leading-[1.4] text-white">
+                        {t.quote}
+                      </p>
+                    </div>
                   </div>
                 )
               )}

@@ -310,6 +310,13 @@ export const EXPERIENCES = [
   },
 ];
 
+export const EXPERIENCE_SLIDER_IMAGES = [
+  "https://framerusercontent.com/images/xcxQQ1waNtZJqJFNv1uOoAOs.jpg",
+  "https://framerusercontent.com/images/CkRGbZ3Tef83yc5ibFgim9s6w.jpg",
+  "https://framerusercontent.com/images/JwJTxroeEh0a7U32iDMSI6d6R8.jpg",
+  "https://framerusercontent.com/images/VX1rSkalWuRIsRIh7yoySMaSpWU.jpg",
+];
+
 export const AWARDS = [
   {
     org: "CSS DESIGN AWARD",
@@ -340,6 +347,7 @@ export const PRICING_PLANS = [
     monthly: 499,
     annual: 399,
     pro: false,
+    includedCount: 4,
     description:
       "Our basic pricing plan is designed to offer extra-ordinary value and features.",
     features: [
@@ -357,6 +365,7 @@ export const PRICING_PLANS = [
     monthly: 799,
     annual: 649,
     pro: true,
+    includedCount: 5,
     description:
       "Our pro pricing plan is designed for a businesses with advanced features.",
     features: [
@@ -374,6 +383,7 @@ export const PRICING_PLANS = [
     monthly: 1299,
     annual: 999,
     pro: false,
+    includedCount: 7,
     description:
       "Our plus pricing plan is designed for a corporate with premium support.",
     features: [
