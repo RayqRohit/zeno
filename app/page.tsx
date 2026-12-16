@@ -2,6 +2,7 @@ import Link from "next/link";
 import Footer from "@/components/Footer";
 import GridLines from "@/components/GridLines";
 import {
+  AboutScrollShowcase,
   FaqAccordion,
   PricingSection,
   ServicesAccordion,
@@ -251,7 +252,7 @@ export default function Home() {
         </section>
 
         {/* ==================== 02 // PORTFOLIO ==================== */}
-        <section id="portfolio" className="py-12 sm:py-20">
+        <section id="portfolio" className="pt-20 pb-12 sm:pt-28 sm:pb-20">
           <SectionHeader
             index="02"
             label="//Portfolio"
@@ -259,117 +260,146 @@ export default function Home() {
           />
 
           <div className="mt-12 flex flex-col justify-between gap-6 md:flex-row md:items-end">
-            <h2 className="font-display text-5xl sm:text-6xl lg:text-8xl font-semibold uppercase tracking-tight text-white">
+            <h2 className="font-display text-5xl sm:text-7xl lg:text-[104px] xl:text-[116px] font-semibold uppercase leading-[0.92] tracking-[-0.02em] text-white">
               Latest
               <br />
               Portfolio
             </h2>
-            <p className="max-w-sm text-sm sm:text-base leading-relaxed text-white/60">
+            <p className="font-display max-w-[310px] text-[15px] sm:text-[17px] font-normal leading-[1.45] text-white md:mb-2">
               My creative spirit comes alive in the digital realm. With nimble
               fingers flying across the device.
             </p>
           </div>
 
-          <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
-            {PROJECTS.map((project, idx) => (
-              <Link
-                key={project.slug}
-                href={`/work/${project.slug}`}
-                className={`group block overflow-hidden rounded-2xl border border-white/[0.08] bg-[#0f0f0f] transition-colors hover:border-white/25 ${idx === 0 ? "md:col-span-2" : ""
-                  }`}
-              >
-                <div className="overflow-hidden bg-[#161616]">
-                  <img
-                    src={project.coverImage}
-                    alt={project.title}
-                    className={`w-full object-cover transition-transform duration-500 group-hover:scale-105 ${idx === 0
-                      ? "h-[340px] sm:h-[520px]"
-                      : "h-[300px] sm:h-[400px]"
-                      }`}
-                  />
-                </div>
-                <div className="flex items-center justify-between p-6">
-                  <div>
-                    <h3 className="font-display text-2xl sm:text-3xl font-medium text-white group-hover:text-[#ff462e] transition-colors">
-                      {project.title}
-                    </h3>
-                    <p className="mt-1 text-xs uppercase tracking-[0.06em] text-white/50">
-                      {project.category}
-                    </p>
+          <div className="mt-20 grid grid-cols-1 gap-12 md:grid-cols-12 md:gap-y-20 sm:mt-24">
+            {PROJECTS.map((project, idx) => {
+              const layoutClasses =
+                [
+                  "md:col-span-6",
+                  "md:col-span-5 md:col-start-8 md:mt-40",
+                  "md:col-span-6 md:col-start-4",
+                  "md:col-span-5 md:self-end",
+                  "md:col-span-6 md:col-start-7",
+                ][idx] || "md:col-span-6";
+
+              const imgHeights =
+                [
+                  "h-[360px] sm:h-[500px]",
+                  "h-[240px] sm:h-[290px]",
+                  "h-[320px] sm:h-[400px]",
+                  "h-[260px] sm:h-[310px]",
+                  "h-[340px] sm:h-[440px]",
+                ][idx] || "h-[360px]";
+
+              return (
+                <Link
+                  key={project.slug}
+                  href={`/work/${project.slug}`}
+                  className={`group block ${layoutClasses}`}
+                >
+                  <div className="overflow-hidden rounded-xl bg-[#161616]">
+                    <img
+                      src={project.coverImage}
+                      alt={project.title}
+                      className={`w-full object-cover transition-transform duration-500 group-hover:scale-105 ${imgHeights}`}
+                    />
                   </div>
-                  <span className="flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-sm transition-all duration-300 group-hover:border-white group-hover:bg-white group-hover:text-black">
-                    ↗
-                  </span>
-                </div>
-              </Link>
-            ))}
+                  <div className="mt-4 flex items-start justify-between">
+                    <div className="flex items-start gap-12 sm:gap-20">
+                      <div className="mt-2 flex items-center gap-1.5">
+                        {PROJECTS.map((_, dotIdx) => (
+                          <span
+                            key={dotIdx}
+                            className={`h-2 w-2 rounded-full ${dotIdx <= idx ? "bg-white" : "bg-white/25"
+                              }`}
+                          />
+                        ))}
+                      </div>
+                      <div>
+                        <h3 className="font-display text-lg sm:text-xl font-medium text-white">
+                          {project.title}
+                        </h3>
+                        <p className="mt-0.5 text-[11px] uppercase tracking-[0.06em] text-white/50">
+                          {project.category}
+                        </p>
+                      </div>
+                    </div>
+                    <svg
+                      className="mt-1 h-5 w-5 text-white transition-transform duration-300 group-hover:translate-x-1"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.8"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        d="M5 12h14m-6-6l6 6-6 6"
+                      />
+                    </svg>
+                  </div>
+                </Link>
+              );
+            })}
           </div>
         </section>
 
         {/* ==================== 03 // WHO AM I ==================== */}
-        <section id="about" className="py-12 sm:py-20">
+        <section id="about" className="py-12 sm:py-24">
           <SectionHeader index="03" label="//Who Am I" tag="Since 2000" />
 
-          <h2 className="mt-12 font-display text-4xl sm:text-6xl lg:text-7xl font-semibold tracking-tight text-white">
-            More About greyola©
-          </h2>
+          <AboutScrollShowcase />
 
-          <div className="mt-12 grid grid-cols-1 gap-10 lg:grid-cols-12 items-start">
-            <div className="lg:col-span-5 overflow-hidden rounded-2xl border border-white/[0.08] bg-[#161616]">
-              <img
-                src="https://framerusercontent.com/images/fgWEhtkY7w3HZA3XVtRwhpYRquM.jpg"
-                alt="Greyola About Portrait"
-                className="h-[460px] sm:h-[560px] w-full object-cover"
-              />
-            </div>
+          <div className="relative z-10 mx-auto mt-14 max-w-3xl space-y-6 text-center sm:mt-16">
+            <p className="font-display text-xl sm:text-2xl lg:text-[28px] font-medium uppercase leading-snug tracking-tight text-white">
+              I&apos;M AN INNOVATIVE DESIGNER AND DIGITAL ARTIST IN USA. MY
+              PASSION FOR MINIMALIST AESTHETICS, ELEGANT TYPOGRAPHY, AND
+              INTUITIVE DESIGN SHINES THROUGH IN MY WORK.
+            </p>
 
-            <div className="lg:col-span-7 flex flex-col justify-between space-y-8 lg:pl-8">
-              <p className="font-display text-xl sm:text-2xl lg:text-3xl font-medium uppercase leading-snug tracking-tight text-white">
-                I&apos;M AN INNOVATIVE DESIGNER AND DIGITAL ARTIST IN USA. MY
-                PASSION FOR MINIMALIST AESTHETICS, ELEGANT TYPOGRAPHY, AND
-                INTUITIVE DESIGN SHINES THROUGH IN MY WORK.
-              </p>
+            <p className="mx-auto max-w-2xl text-sm sm:text-base leading-relaxed text-white/60">
+              I&apos;m on the cutting edge of no-code tools that allow me to
+              bring my creative visions to life. Though my methods may be
+              unconventional, my dedication to the craft is unparalleled. I
+              thrive on finding &quot;unexpected solutions&quot; and believe
+              that with the right perspective, design can elevate the human
+              experience.
+            </p>
 
-              <p className="text-base leading-relaxed text-white/60">
-                I&apos;m on the cutting edge of no-code tools that allow me to
-                bring my creative visions to life. Though my methods may be
-                unconventional, my dedication to the craft is unparalleled. I
-                thrive on finding &quot;unexpected solutions&quot; and believe
-                that with the right perspective, design can elevate the human
-                experience.
-              </p>
-
-              <div>
-                <Link
-                  href="/contact"
-                  className="inline-flex items-center justify-center rounded-full border border-white/40 px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.08em] text-white transition-all hover:border-white hover:bg-white hover:text-black"
-                >
-                  Download Resume
-                </Link>
-              </div>
+            <div className="pt-4">
+              <Link
+                href="/contact"
+                className="font-display inline-flex items-center justify-center rounded-full bg-white px-8 py-4 text-[16px] sm:text-[18px] font-semibold uppercase leading-[20px] tracking-[0px] text-black transition-all hover:bg-[#ff462e] hover:text-white"
+              >
+                Download Resume
+              </Link>
             </div>
           </div>
         </section>
 
         {/* ==================== 04 // SERVICES ==================== */}
-        <section id="services" className="py-12 sm:py-20">
+        <section id="services" className="py-12 sm:py-24">
           <SectionHeader
             index="04"
             label="//Services"
             tag="Fast Delivery"
           />
 
-          <div className="mt-12 mb-12 flex flex-col justify-between gap-6 md:flex-row md:items-end">
-            <h2 className="font-display text-5xl sm:text-6xl lg:text-7xl font-semibold tracking-tight text-white">
-              Pro Services
+          <div className="mt-12 mb-14 flex flex-col justify-between gap-6 md:flex-row md:items-end">
+            <h2 className="font-display text-5xl sm:text-7xl lg:text-[96px] xl:text-[110px] font-semibold uppercase leading-[0.92] tracking-[-0.02em] text-white">
+              PRO
+              <br />
+              SERVICES
             </h2>
-            <p className="max-w-sm text-sm sm:text-base text-white/60">
+            <p className="font-display max-w-[290px] text-[15px] sm:text-[17px] leading-[1.45] text-white md:mb-2">
               Discover our range of services designed to elevate your brand to
               next level.
             </p>
           </div>
 
-          <ServicesAccordion />
+          <div className="lg:ml-auto lg:w-[60%]">
+            <ServicesAccordion />
+          </div>
         </section>
 
         {/* ==================== MY VISION GALLERY ==================== */}

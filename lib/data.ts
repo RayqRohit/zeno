@@ -204,32 +204,62 @@ export const SERVICES = [
   {
     title: "Full Website Sprint",
     subtitle: "Effortless Execution, Rapid Results",
-    details:
-      "End-to-end design and Framer/Next.js launch in 2–3 weeks with responsive layouts, micro-interactions, and SEO setup.",
+    image: "https://framerusercontent.com/images/h3KeQCZx6YUlMZeOcfLNerruCyU.jpg?scale-down-to=512",
+    checklist: [
+      "PRICING STARTS AT $3,999",
+      "KICKOFF & PLANNING",
+      "DESIGN & PROTOTYPING",
+      "DEVELOPMENT & TESTING",
+      "LAUNCH & OPTIMIZATION",
+    ],
   },
   {
     title: "Motion Design",
     subtitle: "Interaction Design, Usability Audits",
-    details:
-      "Fluid scroll choreography, tactile hover states, and purposeful UI motion that elevates brand perception.",
+    image: "https://framerusercontent.com/images/JgEpdaKOH8MWK0dsFYloEuWQA.jpg?scale-down-to=512",
+    checklist: [
+      "PRICING STARTS AT $1,999",
+      "MOTION STORYBOARDING",
+      "MICRO-INTERACTIONS",
+      "SCROLL CHOREOGRAPHY",
+      "PERFORMANCE TUNING",
+    ],
   },
   {
     title: "Full Design Package",
     subtitle: "Logo creation, typography, materials",
-    details:
-      "Complete visual identity system including custom wordmark, type scale, color palette, and brand guidelines.",
+    image: "https://framerusercontent.com/images/dDIcbbzjaYqXw6P9Sb6Y8Lvpjg.jpg?scale-down-to=512",
+    checklist: [
+      "PRICING STARTS AT $2,999",
+      "BRAND DISCOVERY",
+      "LOGO & WORDMARK",
+      "TYPOGRAPHY & COLORS",
+      "BRAND GUIDELINES",
+    ],
   },
   {
     title: "React Development",
     subtitle: "Full Website Development",
-    details:
-      "Production-grade React & Next.js engineering with clean component architecture, CMS integration, and high Core Web Vitals.",
+    image: "https://framerusercontent.com/images/7hPo6r1ptuNISyOzYBdu8c3owo.jpg?scale-down-to=512",
+    checklist: [
+      "PRICING STARTS AT $4,499",
+      "NEXT.JS ARCHITECTURE",
+      "RESPONSIVE UI BUILD",
+      "CMS INTEGRATION",
+      "SEO & DEPLOYMENT",
+    ],
   },
   {
     title: "Web Design",
     subtitle: "Figma File, Sketch File",
-    details:
-      "Pixel-accurate, componentized design files ready for handoff or direct Framer implementation.",
+    image: "https://framerusercontent.com/images/Bw2AqEPPasNjK5QoYFfYTYHloU.jpg?scale-down-to=512",
+    checklist: [
+      "PRICING STARTS AT $1,499",
+      "WIREFRAMING & UX",
+      "COMPONENT LIBRARY",
+      "RESPONSIVE BREAKPOINTS",
+      "FIGMA / SKETCH HANDOFF",
+    ],
   },
 ];
 
