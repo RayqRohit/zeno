@@ -28,7 +28,7 @@ export default function Home() {
 
       <main className="relative z-10 mx-auto max-w-[1480px] px-4 sm:px-6 lg:px-8">
         {/* ==================== HERO SECTION ==================== */}
-        <section className="pt-8 pb-16 sm:pt-10 sm:pb-24">
+        <section className="pt-5 pb-12 sm:pt-7 sm:pb-16">
           <svg
             viewBox="0 0 1420 318"
             className="w-full h-auto overflow-visible select-none"
@@ -53,73 +53,73 @@ export default function Home() {
           {/* 3-Column Hero Details with subtle top & bottom separator lines */}
           <div className="mt-6 border-y border-[#161616] py-7 sm:mt-8 sm:py-8">
             <div className="relative mx-auto flex flex-col items-center justify-between gap-8 sm:flex-row sm:px-10 lg:px-16">
-            {/* Location */}
-            <div className="flex flex-col items-center text-center">
-              <svg
-                className="mb-3 h-7 w-7 text-[#14c700]"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.8"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M12 21s-6-5.686-6-10a6 6 0 1112 0c0 4.314-6 10-6 10z"
-                />
-                <circle cx="12" cy="11" r="2.2" />
-              </svg>
-              <p className="font-display text-[12px] font-medium uppercase leading-[15px] tracking-[0.8px] text-white">
-                BASED IN LOS ANGELES,
-              </p>
-              <p className="font-display mt-0.5 text-[12px] font-medium uppercase leading-[15px] tracking-[0.8px] text-white/60">
-                CALIFORNIA
-              </p>
-            </div>
+              {/* Location */}
+              <div className="flex flex-col items-center text-center">
+                <svg
+                  className="mb-3 h-7 w-7 text-[#14c700]"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.8"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M12 21s-6-5.686-6-10a6 6 0 1112 0c0 4.314-6 10-6 10z"
+                  />
+                  <circle cx="12" cy="11" r="2.2" />
+                </svg>
+                <p className="font-display text-[12px] font-medium uppercase leading-[15px] tracking-[0.8px] text-white">
+                  BASED IN LOS ANGELES,
+                </p>
+                <p className="font-display mt-0.5 text-[12px] font-medium uppercase leading-[15px] tracking-[0.8px] text-white/60">
+                  CALIFORNIA
+                </p>
+              </div>
 
-            {/* Availability (dead center on the middle vertical line) */}
-            <div className="flex flex-col items-center text-center sm:absolute sm:left-1/2 sm:-translate-x-1/2">
-              <svg
-                className="mb-3 h-7 w-7 text-white"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.5"
-              >
-                <circle cx="12" cy="12" r="9" />
-                <ellipse cx="12" cy="12" rx="4" ry="9" />
-                <path d="M3.6 9h16.8M3.6 15h16.8" />
-              </svg>
-              <p className="font-display text-[12px] font-medium uppercase leading-[15px] tracking-[0.8px] text-white">
-                AVAILABLE ALL AROUND
-              </p>
-              <p className="font-display mt-0.5 text-[12px] font-medium uppercase leading-[15px] tracking-[0.8px] text-white/60">
-                WORLDWIDE
-              </p>
-            </div>
+              {/* Availability (dead center on the middle vertical line) */}
+              <div className="flex flex-col items-center text-center sm:absolute sm:left-1/2 sm:-translate-x-1/2">
+                <svg
+                  className="mb-3 h-7 w-7 text-white"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                >
+                  <circle cx="12" cy="12" r="9" />
+                  <ellipse cx="12" cy="12" rx="4" ry="9" />
+                  <path d="M3.6 9h16.8M3.6 15h16.8" />
+                </svg>
+                <p className="font-display text-[12px] font-medium uppercase leading-[15px] tracking-[0.8px] text-white">
+                  AVAILABLE ALL AROUND
+                </p>
+                <p className="font-display mt-0.5 text-[12px] font-medium uppercase leading-[15px] tracking-[0.8px] text-white/60">
+                  WORLDWIDE
+                </p>
+              </div>
 
-            {/* Role */}
-            <div className="flex flex-col items-center text-center">
-              <svg
-                className="mb-3 h-7 w-7 text-[#009dff]"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.8"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
-                />
-              </svg>
-              <p className="font-display text-[12px] font-medium uppercase leading-[15px] tracking-[0.8px] text-white">
-                DIGITAL DESIGNER
-              </p>
-              <p className="font-display mt-0.5 text-[12px] font-medium uppercase leading-[15px] tracking-[0.8px] text-white/60">
-                + FRAMER DEVELOPER
-              </p>
-            </div>
+              {/* Role */}
+              <div className="flex flex-col items-center text-center">
+                <svg
+                  className="mb-3 h-7 w-7 text-[#009dff]"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.8"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+                  />
+                </svg>
+                <p className="font-display text-[12px] font-medium uppercase leading-[15px] tracking-[0.8px] text-white">
+                  DIGITAL DESIGNER
+                </p>
+                <p className="font-display mt-0.5 text-[12px] font-medium uppercase leading-[15px] tracking-[0.8px] text-white/60">
+                  + FRAMER DEVELOPER
+                </p>
+              </div>
             </div>
           </div>
 
@@ -134,71 +134,118 @@ export default function Home() {
         </section>
 
         {/* ==================== 01 // APPROACH ==================== */}
-        <section className="py-12 sm:py-20">
+        <section className="pt-6 pb-8 sm:pt-10 sm:pb-12">
           <SectionHeader
             index="01"
             label="//Approach"
             tag="Three Phases"
           />
 
-          <div className="mt-12 grid grid-cols-1 gap-10 lg:grid-cols-12">
-            <div className="lg:col-span-5">
-              <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-medium leading-[1.1] tracking-tight text-white">
-                I&apos;m Greyola Finn Based in California, USA.
-              </h2>
-              <p className="mt-5 text-base sm:text-lg leading-relaxed text-white/60">
-                I employed responsive designskills to maintain consistency across
-                all devices.
-              </p>
-            </div>
+          {/* Centered Editorial Intro */}
+          <div className="mx-auto mt-14 text-center sm:mt-20">
+            <h2 className="font-display text-3xl sm:text-[6.1vw] xl:text-[92px] font-semibold uppercase leading-[1.0] tracking-[-0.03em] text-white">
+              I&apos;M GREYOLA FINN BASED IN
+              <br />
+              CALIFORNIA, USA.
+            </h2>
+            <p className="mx-auto mt-6 max-w-lg text-base sm:text-lg leading-relaxed text-white/60">
+              I employed responsive designskills to maintain consistency across
+              all devices.
+            </p>
 
-            <div className="lg:col-span-7 grid grid-cols-1 gap-5 sm:grid-cols-3">
-              {APPROACH_PHASES.map((phase) => (
+            {/* 01 - 02 - 03 Timeline Pills with connecting lines */}
+            <div className="mx-auto mt-12 flex max-w-[540px] items-center justify-between px-4 sm:mt-16">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#1a1a1a] text-xs font-display font-semibold text-white tabular-nums">
+                01
+              </div>
+              <div className="h-px flex-1 bg-white/[0.08]" />
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#1a1a1a] text-xs font-display font-semibold text-white tabular-nums">
+                02
+              </div>
+              <div className="h-px flex-1 bg-white/[0.08]" />
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#1a1a1a] text-xs font-display font-semibold text-white tabular-nums">
+                03
+              </div>
+            </div>
+          </div>
+
+          {/* 3 Phases Centered Columns */}
+          <div className="relative z-20 mx-auto mt-20 max-w-[1360px] overflow-hidden border border-[#161616] bg-black sm:mt-24">
+            <div
+              aria-hidden="true"
+              className="bg-noise-pattern pointer-events-none absolute inset-0 opacity-[0.06]"
+            />
+            <div className="relative z-10 grid grid-cols-1 divide-y divide-[#161616] md:grid-cols-3 md:divide-x md:divide-y-0">
+              {APPROACH_PHASES.map((phase, idx) => (
                 <div
                   key={phase.number}
-                  className="flex flex-col justify-between rounded-2xl border border-white/[0.08] bg-[#0f0f0f] p-6"
+                  className="flex flex-col items-center px-6 py-12 text-center sm:py-16"
                 >
-                  <div className="flex items-center justify-between">
-                    <span className="text-xs font-semibold text-[#ff462e] tabular-nums">
-                      {phase.number}
-                    </span>
-                    <div className="flex -space-x-2">
-                      {phase.images.map((img, i) => (
-                        <img
-                          key={i}
-                          src={img}
-                          alt=""
-                          className="h-9 w-9 rounded-full border border-[#0f0f0f] object-cover bg-[#161616]"
-                        />
-                      ))}
-                    </div>
+                  {/* Step Indicator Dots */}
+                  <div className="flex items-center gap-2">
+                    {[0, 1, 2].map((dotIdx) => (
+                      <span
+                        key={dotIdx}
+                        className={`h-2 w-2 rounded-full ${dotIdx <= idx ? "bg-white" : "bg-white/25"
+                          }`}
+                      />
+                    ))}
                   </div>
-                  <div className="mt-10">
-                    <h3 className="font-display text-lg font-medium text-white">
-                      {phase.title}
-                    </h3>
-                    <p className="mt-2 text-xs leading-relaxed text-white/60">
-                      {phase.description}
-                    </p>
+
+                  {/* 3 Small Rounded Square Images */}
+                  <div className="mt-6 flex items-center justify-center gap-2">
+                    {phase.images.map((img, i) => (
+                      <img
+                        key={i}
+                        src={img}
+                        alt=""
+                        className="h-11 w-11 rounded-lg bg-[#161616] object-cover"
+                      />
+                    ))}
                   </div>
+
+                  <h3 className="mt-6 font-display text-base sm:text-lg font-semibold uppercase tracking-tight text-white">
+                    {phase.title}
+                  </h3>
+                  <p className="mt-2 max-w-[250px] text-xs sm:text-sm leading-relaxed text-white/55">
+                    {phase.description}
+                  </p>
                 </div>
               ))}
             </div>
           </div>
 
           {/* Brand Logo Ticker */}
-          <div className="mt-16 overflow-hidden border-y border-white/[0.08] py-8">
-            <div className="animate-marquee flex items-center gap-16">
-              {[...BRAND_LOGOS, ...BRAND_LOGOS, ...BRAND_LOGOS].map(
-                (logo, idx) => (
-                  <img
-                    key={idx}
-                    src={logo}
-                    alt="Partner Logo"
-                    className="h-7 w-auto opacity-70 grayscale transition-opacity hover:opacity-100"
-                  />
-                )
-              )}
+          <div className="relative z-20 mt-24 overflow-hidden border-y border-[#161616] bg-black py-5 sm:mt-32 sm:py-6">
+            <div
+              aria-hidden="true"
+              className="bg-noise-pattern pointer-events-none absolute inset-0 opacity-[0.06]"
+            />
+            <div
+              className="relative z-10 overflow-hidden"
+              style={{
+                maskImage:
+                  "linear-gradient(to right, transparent, black 14%, black 86%, transparent)",
+                WebkitMaskImage:
+                  "linear-gradient(to right, transparent, black 14%, black 86%, transparent)",
+              }}
+            >
+              <div className="animate-marquee flex items-center gap-4 sm:gap-5">
+                {[...BRAND_LOGOS, ...BRAND_LOGOS, ...BRAND_LOGOS].map(
+                  (logo, idx) => (
+                    <div
+                      key={idx}
+                      className="flex h-[140px] w-[220px] shrink-0 items-center justify-center rounded-[10px] border border-[#161616] bg-[#0a0a0a] sm:h-[170px] sm:w-[255px]"
+                    >
+                      <img
+                        src={logo}
+                        alt="Partner Logo"
+                        className="h-8 sm:h-9 w-auto opacity-90 transition-opacity hover:opacity-100"
+                      />
+                    </div>
+                  )
+                )}
+              </div>
             </div>
           </div>
         </section>
@@ -228,19 +275,17 @@ export default function Home() {
               <Link
                 key={project.slug}
                 href={`/work/${project.slug}`}
-                className={`group block overflow-hidden rounded-2xl border border-white/[0.08] bg-[#0f0f0f] transition-colors hover:border-white/25 ${
-                  idx === 0 ? "md:col-span-2" : ""
-                }`}
+                className={`group block overflow-hidden rounded-2xl border border-white/[0.08] bg-[#0f0f0f] transition-colors hover:border-white/25 ${idx === 0 ? "md:col-span-2" : ""
+                  }`}
               >
                 <div className="overflow-hidden bg-[#161616]">
                   <img
                     src={project.coverImage}
                     alt={project.title}
-                    className={`w-full object-cover transition-transform duration-500 group-hover:scale-105 ${
-                      idx === 0
-                        ? "h-[340px] sm:h-[520px]"
-                        : "h-[300px] sm:h-[400px]"
-                    }`}
+                    className={`w-full object-cover transition-transform duration-500 group-hover:scale-105 ${idx === 0
+                      ? "h-[340px] sm:h-[520px]"
+                      : "h-[300px] sm:h-[400px]"
+                      }`}
                   />
                 </div>
                 <div className="flex items-center justify-between p-6">
