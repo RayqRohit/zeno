@@ -1,5 +1,6 @@
 "use client";
 
+import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 
 export default function Footer() {
@@ -8,19 +9,11 @@ export default function Footer() {
   };
 
   return (
-    <footer className="relative z-10 border-t border-white/[0.08] bg-transparent">
-      <div className="mx-auto max-w-[1480px] px-4 pt-20 pb-8 sm:px-6 lg:px-8">
+    <footer className="relative z-10 bg-transparent">
+      <div className="mx-auto max-w-[1480px] px-4 pt-20 pb-8 sm:px-6 sm:pt-28 lg:px-8">
         {/* Top CTA Block */}
-        <div className="relative flex flex-col items-center text-center">
-          <div className="mb-8 h-[160px] w-[130px] overflow-hidden rounded-xl border border-white/10 sm:h-[200px] sm:w-[160px]">
-            <img
-              src="https://framerusercontent.com/images/u6Idk7qL4dVIYM1Dq4mj29hIpaM.jpg"
-              alt="Greyola Portrait"
-              className="h-full w-full object-cover"
-            />
-          </div>
-
-          <h2 className="font-display text-[11vw] sm:text-[9vw] lg:text-[120px] font-semibold uppercase leading-[0.9] tracking-[-0.03em] text-white">
+        <div className="flex flex-col items-center text-center">
+          <h2 className="font-display text-5xl sm:text-7xl lg:text-[116px] font-semibold uppercase leading-[0.9] tracking-[0.01em] text-white">
             Let&apos;S WORK
             <br />
             TOGETHER
@@ -28,38 +21,50 @@ export default function Footer() {
 
           <Link
             href="/contact"
-            className="mt-8 inline-flex items-center justify-center rounded-full border border-white/50 bg-transparent px-8 py-3.5 text-xs font-semibold uppercase tracking-[0.08em] text-white transition-all duration-300 hover:border-white hover:bg-white hover:text-black"
+            className="font-display mt-8 inline-flex items-center justify-center rounded-full bg-white px-9 py-4 text-[15px] sm:text-[18px] font-semibold uppercase leading-[20px] tracking-[0px] text-black transition-all duration-300 hover:bg-[#ff462e] hover:text-white"
           >
             CONTACT NOW
           </Link>
         </div>
 
-        {/* Middle Info Grid */}
-        <div className="mt-20 grid grid-cols-1 gap-10 border-t border-white/[0.08] pt-12 md:grid-cols-3">
-          <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.06em] text-white">
-              BASED IN Los Angeles,
+        {/* Middle Row: Location | Portrait | Role */}
+        <div className="mx-auto mt-16 grid max-w-6xl grid-cols-1 items-center gap-8 md:grid-cols-3 sm:mt-20">
+          <div className="text-center">
+            <p className="font-display text-[13px] font-semibold uppercase leading-snug tracking-[0.8px] text-white">
+              BASED IN LOS ANGELES,
             </p>
-            <p className="mt-1 text-xs uppercase tracking-[0.06em] text-white/60">
+            <p className="font-display mt-1 text-[13px] font-medium uppercase leading-snug tracking-[0.8px] text-white/50">
               CALIFORNIA
             </p>
-            <p className="mt-6 text-xs font-semibold uppercase tracking-[0.06em] text-white">
-              DIgital Designer
-            </p>
-            <p className="mt-1 text-xs uppercase tracking-[0.06em] text-white/60">
-              + Framer Developer
-            </p>
           </div>
 
-          <div>
-            <p className="text-xs uppercase leading-relaxed tracking-[0.04em] text-white/70">
-              BASED IN USA, I AM AN INNOVATIVE DESIGNER AND DIGITAL ARTIST. MY
-              PASSION FOR MINIMALIST AESTHETICS, ELEGANT TYPOGRAPHY, AND
-              INTUITIVE DESIGN IS EVIDENT IN MY WORK.
-            </p>
+          <div className="mx-auto w-[260px] sm:w-[330px] overflow-hidden rounded-2xl bg-[#161616]">
+            <img
+              src="https://framerusercontent.com/images/u6Idk7qL4dVIYM1Dq4mj29hIpaM.jpg"
+              alt="Greyola Portrait"
+              className="h-[360px] sm:h-[460px] w-full object-cover object-top"
+            />
           </div>
 
-          <div className="flex flex-col items-start md:items-end gap-3">
+          <div className="text-center">
+            <p className="font-display text-[13px] font-semibold uppercase leading-snug tracking-[0.8px] text-white">
+              DIGITAL DESIGNER
+            </p>
+            <p className="font-display mt-1 text-[13px] font-medium uppercase leading-snug tracking-[0.8px] text-white/50">
+              + FRAMER DEVELOPER
+            </p>
+          </div>
+        </div>
+
+        {/* Centered Bio + Social Links */}
+        <div className="mx-auto mt-14 max-w-4xl text-center sm:mt-16">
+          <p className="font-display text-lg sm:text-xl font-semibold uppercase leading-relaxed tracking-[0.02em] text-white">
+            BASED IN USA, I AM AN INNOVATIVE DESIGNER AND DIGITAL ARTIST. MY
+            PASSION FOR MINIMALIST AESTHETICS, ELEGANT TYPOGRAPHY, AND
+            INTUITIVE DESIGN IS EVIDENT IN MY WORK.
+          </p>
+
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-8">
             {[
               { name: "Instagram", href: "https://instagram.com" },
               { name: "Dribbble", href: "https://dribbble.com" },
@@ -70,29 +75,52 @@ export default function Footer() {
                 href={social.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.06em] text-white transition-colors hover:text-[#ff462e]"
+                className="group inline-flex items-center gap-1.5 font-display text-lg sm:text-xl font-bold uppercase tracking-[0.06em] text-white transition-colors hover:text-[#ff462e]"
               >
                 <span>{social.name}</span>
-                <span className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
-                  ↗
-                </span>
+                <ArrowUpRight className="h-5 w-5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
             ))}
           </div>
         </div>
 
+        {/* Giant Full-Width GREYOLA Wordmark */}
+        <div className="mt-16 sm:mt-20">
+          <svg
+            viewBox="0 0 1420 235"
+            className="w-full h-auto overflow-visible select-none"
+            aria-label="GREYOLA"
+          >
+            <foreignObject
+              width="100%"
+              height="100%"
+              style={{ overflow: "visible" }}
+            >
+              <div className="flex h-full w-full items-center justify-center">
+                <span
+                  className="font-display font-semibold uppercase text-center text-white whitespace-nowrap"
+                  style={{
+                    fontSize: "296px",
+                    lineHeight: "80%",
+                    letterSpacing: "-4px",
+                  }}
+                >
+                  GREYOLA
+                </span>
+              </div>
+            </foreignObject>
+          </svg>
+        </div>
+
         {/* Bottom Copyright Bar */}
-        <div className="mt-16 flex flex-col items-center justify-between gap-4 border-t border-white/[0.08] pt-6 text-xs uppercase tracking-[0.08em] text-white/60 sm:flex-row">
-          <span className="font-display font-semibold text-white">
-            GREYOLa
-          </span>
+        <div className="mt-2 flex items-center justify-between pt-2 font-display text-lg sm:text-xl font-semibold uppercase tracking-[0.06em] text-white">
           <span>©2024 MANDRO DESIGN</span>
           <button
             type="button"
             onClick={scrollToTop}
-            className="text-white/70 transition-colors hover:text-white cursor-pointer"
+            className="transition-colors hover:text-[#ff462e] cursor-pointer"
           >
-            Back To Top ↑
+            Back To Top
           </button>
         </div>
       </div>

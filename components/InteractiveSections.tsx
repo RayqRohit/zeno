@@ -355,42 +355,54 @@ export function PricingSection() {
 }
 
 export function FaqAccordion({ items = FAQS }: { items?: typeof FAQS }) {
-  const [openIdx, setOpenIdx] = useState<number | null>(0);
+  const [openIdx, setOpenIdx] = useState<number | null>(null);
 
   return (
-    <div className="divide-y divide-white/[0.08] border-y border-white/[0.08]">
-      {items.map((faq, idx) => {
-        const isOpen = openIdx === idx;
-        return (
-          <div key={faq.number}>
-            <button
-              type="button"
-              onClick={() => setOpenIdx(isOpen ? null : idx)}
-              className="flex w-full items-center justify-between py-6 text-left transition-colors hover:text-[#ff462e] cursor-pointer"
-            >
-              <div className="flex items-baseline gap-6">
-                <span className="text-xs font-medium text-white/40 tabular-nums">
-                  {faq.number}
-                </span>
-                <span className="font-display text-lg sm:text-xl font-medium text-white">
-                  {faq.question}
-                </span>
-              </div>
-              <span
-                className={`ml-4 flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-white/20 text-base transition-transform duration-300 ${isOpen ? "rotate-45 border-white bg-white text-black" : ""
+    <div className="relative z-20 mx-auto max-w-6xl overflow-hidden bg-black">
+      <div
+        aria-hidden="true"
+        className="bg-noise-pattern pointer-events-none absolute inset-0 opacity-[0.06] will-change-transform"
+      />
+      <div className="relative z-10 divide-y divide-[#161616] border-y border-[#161616]">
+        {items.map((faq, idx) => {
+          const isOpen = openIdx === idx;
+          return (
+            <div key={faq.number} className="group">
+              <button
+                type="button"
+                onClick={() => setOpenIdx(isOpen ? null : idx)}
+                className="flex w-full items-center justify-between py-6 sm:py-7 text-left transition-colors cursor-pointer"
+              >
+                <div className="flex items-baseline gap-10 sm:gap-16">
+                  <span className="font-display text-sm font-semibold text-white/70 tabular-nums shrink-0">
+                    {faq.number}
+                  </span>
+                  <span className="font-display text-base sm:text-lg font-semibold uppercase tracking-tight text-white transition-colors group-hover:text-white/80">
+                    {faq.question}
+                  </span>
+                </div>
+                <Plus
+                  className={`ml-4 h-5 w-5 shrink-0 text-white/80 transition-transform duration-300 ease-out ${isOpen ? "rotate-45" : ""
+                    }`}
+                  strokeWidth={2}
+                />
+              </button>
+              <div
+                className={`grid transition-[grid-template-rows,opacity] ${isOpen
+                  ? "grid-rows-[1fr] opacity-100 duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]"
+                  : "grid-rows-[0fr] opacity-0 duration-200 ease-in-out"
                   }`}
               >
-                +
-              </span>
-            </button>
-            {isOpen && (
-              <div className="pb-6 pl-10 pr-12 text-sm leading-relaxed text-white/65 max-w-3xl">
-                {faq.answer}
+                <div className="min-h-0 overflow-hidden">
+                  <div className="pb-6 pl-14 sm:pl-20 pr-8 text-base sm:text-[17px] leading-relaxed text-white/65">
+                    {faq.answer}
+                  </div>
+                </div>
               </div>
-            )}
-          </div>
-        );
-      })}
+            </div>
+          );
+        })}
+      </div>
     </div>
   );
 }

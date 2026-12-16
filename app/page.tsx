@@ -696,7 +696,7 @@ export default function Home() {
         </section>
 
         {/* ==================== 011 // TESTIMONIALS ==================== */}
-        <section className="py-12 sm:py-24">
+        <section className="pt-12 pb-10 sm:pt-24 sm:pb-16">
           <SectionHeader index="011" label="//Testimonial" tag="Voices" />
 
           <h2 className="mt-14 mb-12 text-center font-display text-2xl sm:text-4xl lg:text-[42px] font-semibold uppercase leading-[1.08] tracking-[-0.02em] text-white">
@@ -801,10 +801,10 @@ export default function Home() {
         </section>
 
         {/* ==================== 012 // FAQ ==================== */}
-        <section className="py-12 sm:py-20">
+        <section className="pt-10 pb-12 sm:pt-14 sm:pb-24">
           <SectionHeader index="012" label="//FAQ" tag="Concerns" />
 
-          <h2 className="mt-12 mb-10 font-display text-4xl sm:text-6xl font-semibold tracking-tight text-white">
+          <h2 className="mt-14 mb-12 text-center font-display text-2xl sm:text-4xl lg:text-[42px] font-semibold uppercase leading-[1.08] tracking-[-0.02em] text-white">
             Frequently
             <br />
             Asked Questions
