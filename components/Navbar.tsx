@@ -40,7 +40,7 @@ export default function Navbar() {
   const navItems = [
     { label: "HOME", href: "/" },
     { label: "WORK", href: "/work" },
-    { label: "PHOTOGRAHY", href: "/#about" },
+    { label: "PHOTOGRAHY", href: "/photography" },
     { label: "ARTICLE", href: "/#services" },
     { label: "CONTACT", href: "/contact" },
   ];
@@ -147,6 +147,7 @@ export default function Navbar() {
             const isCurrent =
               (item.href === "/" && pathname === "/") ||
               (item.href === "/work" && pathname.startsWith("/work")) ||
+              (item.href === "/photography" && pathname === "/photography") ||
               (item.href === "/contact" && pathname === "/contact");
             return (
               <Link
