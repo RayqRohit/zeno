@@ -3,16 +3,22 @@
 import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 
-export default function Footer() {
+export default function Footer({ compact = false }: { compact?: boolean }) {
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   return (
     <footer className="relative z-10 bg-transparent">
-      <div className="mx-auto max-w-[1480px] px-4 pt-20 pb-8 sm:px-6 sm:pt-28 lg:px-8">
-        {/* Top CTA Block */}
-        <div className="flex flex-col items-center text-center">
+      <div
+        className={`mx-auto max-w-[1480px] px-4 pb-8 sm:px-6 lg:px-8 ${
+          compact ? "pt-6 sm:pt-10" : "pt-20 sm:pt-28"
+        }`}
+      >
+        {!compact && (
+          <>
+            {/* Top CTA Block */}
+            <div className="flex flex-col items-center text-center">
           <h2 className="font-display text-5xl sm:text-7xl lg:text-[116px] font-semibold uppercase leading-[0.9] tracking-[0.01em] text-white">
             Let&apos;S WORK
             <br />
@@ -83,9 +89,11 @@ export default function Footer() {
             ))}
           </div>
         </div>
+          </>
+        )}
 
         {/* Giant Full-Width GREYOLA Wordmark */}
-        <div className="mt-16 sm:mt-20">
+        <div className={compact ? "mt-6 sm:mt-10" : "mt-16 sm:mt-20"}>
           <svg
             viewBox="0 0 1420 235"
             className="w-full h-auto overflow-visible select-none"

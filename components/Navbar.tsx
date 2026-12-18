@@ -41,7 +41,7 @@ export default function Navbar() {
     { label: "HOME", href: "/" },
     { label: "WORK", href: "/work" },
     { label: "PHOTOGRAHY", href: "/photography" },
-    { label: "ARTICLE", href: "/#services" },
+    { label: "ARTICLE", href: "/blog" },
     { label: "CONTACT", href: "/contact" },
   ];
 
@@ -120,7 +120,9 @@ export default function Navbar() {
             className="font-display flex items-center text-[15px] sm:text-[18px] font-medium leading-[28px] tracking-[0px] uppercase"
           >
             <span className="text-white/60">LOCAL/</span>
-            <span className="text-white tabular-nums">{time}</span>
+            <span className="ml-1 text-white tabular-nums">
+              46° 28&apos; 58.6272&quot; N
+            </span>
           </Link>
 
           <button

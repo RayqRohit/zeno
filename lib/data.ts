@@ -532,3 +532,83 @@ export const FAQS = [
       "You receive the complete responsive site architecture, all reusable components, smooth animations, and lifetime updates.",
   },
 ];
+
+export interface BlogPost {
+  slug: string;
+  title: string;
+  date: string;
+  image: string;
+  alt: string;
+  summary: string;
+  content: string[];
+}
+
+export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "trend-evolution",
+    title: "Trend Evolution",
+    date: "August 16, 2024",
+    image: "https://framerusercontent.com/images/wRW3opvzRPDYmTCnHIUuzxKrP0.jpg",
+    alt: "Woman",
+    summary:
+      "How minimalist Swiss typography, editorial grids, and subtle motion shaped modern digital portfolios over the past decade.",
+    content: [
+      "Digital design has shifted from decorative skeuomorphism toward quiet confidence—where negative space, typographic hierarchy, and intentional pacing do the heavy lifting.",
+      "Across brand systems and interactive web experiences, the strongest work balances restraint with moments of tactile delight: crisp hairline dividers, smooth scroll-linked reveals, and high-contrast editorial layouts.",
+      "Rather than chasing every visual fad, durable creative direction focuses on clarity, rhythm, and emotional resonance that ages gracefully.",
+    ],
+  },
+  {
+    slug: "artic-gallery",
+    title: "Artic Gallery",
+    date: "July 12, 2025",
+    image: "https://framerusercontent.com/images/AAMaOnnB9aSb61chc95TeWuJwU.jpg",
+    alt: "Deer",
+    summary:
+      "Curating visual stories from northern landscapes with an emphasis on natural light, stillness, and atmospheric framing.",
+    content: [
+      "Working in cold, overcast climates strips away visual noise and leaves only form, texture, and subtle tonal shifts.",
+      "For Artic Gallery, the goal was to mirror that quiet atmosphere online—letting full-bleed photography breathe inside an unhurried grid.",
+      "Every frame is sequenced to guide the viewer's eye naturally from wide environmental shots to intimate portraits.",
+    ],
+  },
+  {
+    slug: "positive-energy",
+    title: "Positive Energy®",
+    date: "November 12, 2023",
+    image: "https://framerusercontent.com/images/Ib79gTy2MH5by2gIxs0bdviNCU.jpg",
+    alt: "Car On Highway",
+    summary:
+      "Designing a kinetic brand identity and web flagship built around momentum, clean energy, and forward motion.",
+    content: [
+      "Positive Energy® needed a digital presence that felt fast without feeling chaotic. We anchored the visual language on bold condensed headlines paired with crisp monochrome surfaces.",
+      "By combining editorial storytelling with real-time motion cues, the experience captures the feeling of open-road velocity.",
+    ],
+  },
+  {
+    slug: "xiong-wall",
+    title: "Xiong Wall",
+    date: "September 12, 2025",
+    image: "https://framerusercontent.com/images/y1cHlwuLZHiEutYKeQ9Q2x2lxg.jpg",
+    alt: "Dog",
+    summary:
+      "Exploring tactile photography, warm human-animal portraits, and stripped-back gallery layouts that put emotion first.",
+    content: [
+      "Great portraiture happens in the unscripted seconds between poses. Xiong Wall celebrates candid expressions captured on medium-format digital and film.",
+      "On the web, removing unnecessary chrome ensures nothing competes with the warmth and immediacy of each photograph.",
+    ],
+  },
+  {
+    slug: "hideaway",
+    title: "Hideaway",
+    date: "April 11, 2023",
+    image: "https://framerusercontent.com/images/clZw3cNkKiFwbuesq75z0b9dkwU.jpg",
+    alt: "Classic Cars",
+    summary:
+      "A visual study of vintage automotive silhouettes, analog craftsmanship, and timeless industrial design.",
+    content: [
+      "Classic automobiles carry a sculptural honesty that still inspires contemporary product design—clean proportions, tactile controls, and unmistakable stance.",
+      "Hideaway documents restored icons in quiet coastal light, pairing archival typography with generous framing.",
+    ],
+  },
+];

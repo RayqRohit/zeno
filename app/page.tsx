@@ -161,21 +161,21 @@ export default function Home() {
                   </div>
 
                   {/* 3 Small Rounded Square Images */}
-                  <div className="mt-6 flex items-center justify-center gap-2">
+                  <div className="mt-6 flex items-center justify-center gap-2.5">
                     {phase.images.map((img, i) => (
                       <img
                         key={i}
                         src={img}
                         alt=""
-                        className="h-11 w-11 rounded-lg bg-[#161616] object-cover"
+                        className="h-14 w-14 sm:h-16 sm:w-16 rounded-lg bg-[#161616] object-cover"
                       />
                     ))}
                   </div>
 
-                  <h3 className="mt-6 font-display text-base sm:text-lg font-semibold uppercase tracking-tight text-white">
+                  <h3 className="mt-6 font-display text-lg sm:text-xl font-semibold uppercase tracking-tight text-white">
                     {phase.title}
                   </h3>
-                  <p className="mt-2 max-w-[250px] text-xs sm:text-sm leading-relaxed text-white/55">
+                  <p className="mt-2.5 max-w-[290px] text-sm sm:text-base leading-relaxed text-white/55">
                     {phase.description}
                   </p>
                 </div>
