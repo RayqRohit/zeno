@@ -46,18 +46,18 @@ export default function Footer({ compact = false }: { compact?: boolean }) {
 
           <div className="mx-auto w-[260px] sm:w-[330px] overflow-hidden rounded-2xl bg-[#161616]">
             <img
-              src="https://framerusercontent.com/images/u6Idk7qL4dVIYM1Dq4mj29hIpaM.jpg"
-              alt="Greyola Portrait"
-              className="h-[360px] sm:h-[460px] w-full object-cover object-top"
+              src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=900&q=85"
+              alt="Klyro Studio Director"
+              className="h-[360px] sm:h-[460px] w-full object-cover object-center"
             />
           </div>
 
           <div className="text-center">
             <p className="font-display text-[13px] font-semibold uppercase leading-snug tracking-[0.8px] text-white">
-              DIGITAL DESIGNER
+              FILM PRODUCTION
             </p>
             <p className="font-display mt-1 text-[13px] font-medium uppercase leading-snug tracking-[0.8px] text-white/50">
-              + FRAMER DEVELOPER
+              + PHOTOGRAPHY STUDIO
             </p>
           </div>
         </div>
@@ -65,16 +65,16 @@ export default function Footer({ compact = false }: { compact?: boolean }) {
         {/* Centered Bio + Social Links */}
         <div className="mx-auto mt-14 max-w-4xl text-center sm:mt-16">
           <p className="font-display text-lg sm:text-xl font-semibold uppercase leading-relaxed tracking-[0.02em] text-white">
-            BASED IN USA, I AM AN INNOVATIVE DESIGNER AND DIGITAL ARTIST. MY
-            PASSION FOR MINIMALIST AESTHETICS, ELEGANT TYPOGRAPHY, AND
-            INTUITIVE DESIGN IS EVIDENT IN MY WORK.
+            BASED IN LOS ANGELES, KLYRO IS AN INDEPENDENT FILM PRODUCTION AND
+            PHOTOGRAPHY STUDIO. WE CRAFT CINEMATIC COMMERCIALS, MUSIC VIDEOS, AND
+            HIGH-CONTRAST EDITORIAL STILLS.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center justify-center gap-8">
             {[
               { name: "Instagram", href: "https://instagram.com" },
-              { name: "Dribbble", href: "https://dribbble.com" },
-              { name: "Twitter", href: "https://twitter.com" },
+              { name: "Vimeo", href: "https://vimeo.com" },
+              { name: "YouTube", href: "https://youtube.com" },
             ].map((social) => (
               <a
                 key={social.name}
@@ -97,7 +97,7 @@ export default function Footer({ compact = false }: { compact?: boolean }) {
           <svg
             viewBox="0 0 1420 235"
             className="w-full h-auto overflow-visible select-none"
-            aria-label="GREYOLA"
+            aria-label="KLYRO"
           >
             <foreignObject
               width="100%"
@@ -113,7 +113,7 @@ export default function Footer({ compact = false }: { compact?: boolean }) {
                     letterSpacing: "-4px",
                   }}
                 >
-                  GREYOLA
+                  KLYRO
                 </span>
               </div>
             </foreignObject>
@@ -122,7 +122,7 @@ export default function Footer({ compact = false }: { compact?: boolean }) {
 
         {/* Bottom Copyright Bar */}
         <div className="mt-2 flex items-center justify-between pt-2 font-display text-lg sm:text-xl font-semibold uppercase tracking-[0.06em] text-white">
-          <span>©2024 MANDRO DESIGN</span>
+          <span>©2025 KLYRO STUDIO</span>
           <button
             type="button"
             onClick={scrollToTop}

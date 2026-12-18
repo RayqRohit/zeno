@@ -17,12 +17,12 @@ export default function WorkPage() {
         {/* Top Header */}
         <div className="text-center">
           <p className="font-display text-sm sm:text-base font-medium uppercase tracking-[0.08em] text-white/50 tabular-nums">
-            (2021 - 2025)
+            (2022 - 2025)
           </p>
           <h1 className="mt-4 font-display text-5xl sm:text-7xl lg:text-[124px] xl:text-[140px] font-semibold uppercase leading-[0.9] tracking-[-0.02em] text-white">
             SELECTED
             <br />
-            WORKS
+            FILMS
           </h1>
         </div>
 
@@ -93,7 +93,7 @@ export default function WorkPage() {
 
         {/* 02 // FAQ */}
         <section className="mt-20 pt-10 sm:mt-28 sm:pt-14">
-          <SectionHeader index="02" label="//FAQ" tag="Concerns" />
+          <SectionHeader index="02" label="//FAQ" tag="Production" />
 
           <h2 className="mt-14 mb-12 text-center font-display text-2xl sm:text-4xl lg:text-[42px] font-semibold uppercase leading-[1.08] tracking-[-0.02em] text-white">
             Frequently

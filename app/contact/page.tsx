@@ -16,11 +16,11 @@ export default function ContactPage() {
           {/* Left Column */}
           <div className="lg:col-span-6 lg:pt-8">
             <h1 className="font-display text-5xl sm:text-6xl lg:text-[64px] font-semibold uppercase leading-[1.02] tracking-[-0.02em] text-white">
-              RING A BELL!
+              BOOK A SHOOT!
             </h1>
             <p className="mt-3 max-w-md text-base sm:text-[18px] leading-relaxed text-white/50">
-              Reach out and let&apos;s create something amazing together.
-              Let&apos;s achieve greatness.
+              Tell us about your upcoming film, commercial, or editorial
+              shoot. Let&apos;s bring your vision to screen.
             </p>
 
             <div className="mt-12 sm:mt-14">
@@ -32,8 +32,8 @@ export default function ContactPage() {
           <div className="lg:col-span-6">
             <div className="overflow-hidden rounded-[10px] bg-[#161616]">
               <img
-                src="https://framerusercontent.com/images/zEpDXPZC2eQXAP6zacJ2FgCv4.jpg?scale-down-to=2048"
-                alt="Man"
+                src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1400&q=85"
+                alt="Klyro Film Production Set"
                 className="h-[480px] w-full object-cover sm:h-[600px] lg:h-[740px]"
               />
             </div>
@@ -44,7 +44,7 @@ export default function ContactPage() {
         <div className="mt-20 grid grid-cols-1 gap-10 border-y border-white/[0.08] py-12 sm:grid-cols-2 sm:py-16 lg:mt-28 lg:grid-cols-4">
           <div>
             <p className="font-display text-xs sm:text-[13px] font-medium uppercase tracking-[0.06em] text-white/45">
-              FOLLOW ME
+              FOLLOW KLYRO
             </p>
             <div className="mt-6 flex flex-col gap-3.5 font-display text-base sm:text-[18px] font-semibold uppercase tracking-[0.01em] text-white">
               <a
@@ -56,20 +56,20 @@ export default function ContactPage() {
                 Instagram <ArrowUpRight className="h-4 w-4" />
               </a>
               <a
-                href="https://dribbble.com"
+                href="https://vimeo.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 transition-colors hover:text-white/70"
               >
-                Dribbble <ArrowUpRight className="h-4 w-4" />
+                Vimeo <ArrowUpRight className="h-4 w-4" />
               </a>
               <a
-                href="https://twitter.com"
+                href="https://youtube.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 transition-colors hover:text-white/70"
               >
-                Twitter <ArrowUpRight className="h-4 w-4" />
+                YouTube <ArrowUpRight className="h-4 w-4" />
               </a>
             </div>
           </div>
@@ -101,11 +101,11 @@ export default function ContactPage() {
 
           <div>
             <p className="font-display text-xs sm:text-[13px] font-medium uppercase tracking-[0.06em] text-white/45">
-              EMAIL ME
+              STUDIO EMAIL
             </p>
             <div className="mt-6 space-y-3.5 font-display text-base sm:text-[18px] font-semibold uppercase tracking-[0.01em] text-white">
-              <p>Hello@Greyola.design</p>
-              <p>Zeny@greyola.com</p>
+              <p>hello@klyrostudio.com</p>
+              <p>bookings@klyrostudio.com</p>
             </div>
           </div>
         </div>

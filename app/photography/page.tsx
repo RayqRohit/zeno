@@ -14,12 +14,12 @@ export default function PhotographyPage() {
         {/* Top Header */}
         <div className="text-center">
           <p className="font-display text-xs sm:text-sm font-medium uppercase tracking-[0.08em] text-white/50">
-            PHOTOGRAPHY
+            KLYRO ARCHIVE
           </p>
           <h1 className="mt-4 font-display text-5xl sm:text-7xl lg:text-[124px] xl:text-[140px] font-semibold uppercase leading-[0.9] tracking-[-0.02em] text-white">
-            GALLERY
+            STILLS &amp;
             <br />
-            HIGHLIGHTS
+            FRAMES
           </h1>
         </div>
 
@@ -28,8 +28,8 @@ export default function PhotographyPage() {
           {/* Row 1: Full-width banner */}
           <div className="overflow-hidden rounded-[10px] bg-[#161616]">
             <img
-              src="https://framerusercontent.com/images/AXOS1RPyWj5E2VIm0nV9pEwztc.jpg?scale-down-to=2048"
-              alt="Man Workout"
+              src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1800&q=85"
+              alt="Nocturnal Automotive Commercial Still"
               className="h-[260px] w-full object-cover sm:h-[460px] lg:h-[640px]"
             />
           </div>
@@ -38,15 +38,15 @@ export default function PhotographyPage() {
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
             <div className="overflow-hidden rounded-[10px] bg-[#161616]">
               <img
-                src="https://framerusercontent.com/images/3GYR89K4ORceO5rSLOfAda8dmM.jpeg"
-                alt="Snow Gliding"
+                src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=85"
+                alt="Monochrome Editorial Portrait"
                 className="h-[340px] w-full object-cover sm:h-[480px] lg:h-[580px]"
               />
             </div>
             <div className="overflow-hidden rounded-[10px] bg-[#161616]">
               <img
-                src="https://framerusercontent.com/images/LDCWI3S7hUu9mIo9jDOyatwvq8k.jpg?scale-down-to=2048"
-                alt="Woman And Dog"
+                src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=85"
+                alt="Live Concert Stage Lighting"
                 className="h-[340px] w-full object-cover sm:h-[480px] lg:h-[580px]"
               />
             </div>
@@ -57,26 +57,23 @@ export default function PhotographyPage() {
             <div className="flex flex-col gap-6">
               <div className="overflow-hidden rounded-[10px] bg-[#161616]">
                 <img
-                  src="https://framerusercontent.com/images/EHEjFFKoJs9qAEeCogTaa5yhVQ.jpg?scale-down-to=2048"
-                  alt="Woman Workout"
+                  src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=85"
+                  alt="Cinema Camera Rig on Set"
                   className="h-[240px] w-full object-cover sm:h-[300px] lg:h-[340px]"
                 />
               </div>
               <div className="overflow-hidden rounded-[10px] bg-[#161616]">
-                <video
-                  src="https://framerusercontent.com/assets/o03WKETOylCLv1phXY6ppDB7ABk.mp4"
-                  autoPlay
-                  loop
-                  muted
-                  playsInline
+                <img
+                  src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1200&q=85"
+                  alt="Anamorphic Film Projection"
                   className="h-[240px] w-full object-cover sm:h-[300px] lg:h-[340px]"
                 />
               </div>
             </div>
             <div className="relative h-[460px] overflow-hidden rounded-[10px] bg-[#161616] md:h-full">
               <img
-                src="https://framerusercontent.com/images/lx6khhgE0jyhLDYaQYbfgxiEWFw.jpg?scale-down-to=2048"
-                alt="Retro Car"
+                src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1200&q=85"
+                alt="High-Contrast Fashion Editorial"
                 className="h-full w-full object-cover md:absolute md:inset-0"
               />
             </div>
@@ -85,8 +82,8 @@ export default function PhotographyPage() {
           {/* Row 4: Full-width banner */}
           <div className="overflow-hidden rounded-[10px] bg-[#161616]">
             <img
-              src="https://framerusercontent.com/images/cZ0bg5LLPT23Snm7qbRJTVb5mg.jpg?scale-down-to=2048"
-              alt="Man Cycling"
+              src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1800&q=85"
+              alt="Alpine Expedition Documentary Frame"
               className="h-[260px] w-full object-cover sm:h-[460px] lg:h-[640px]"
             />
           </div>
@@ -95,23 +92,23 @@ export default function PhotographyPage() {
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
             <div className="relative h-[460px] overflow-hidden rounded-[10px] bg-[#161616] md:h-full">
               <img
-                src="https://framerusercontent.com/images/aM3ifzsvSSLTZaMJnJsFvC6Dec.jpg?scale-down-to=4096"
-                alt="Man And Woman"
+                src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1200&q=85"
+                alt="Studio Fashion Silhouette"
                 className="h-full w-full object-cover md:absolute md:inset-0"
               />
             </div>
             <div className="flex flex-col gap-6">
               <div className="overflow-hidden rounded-[10px] bg-[#161616]">
                 <img
-                  src="https://framerusercontent.com/images/yXIle99BqIoeoOMRaDBNi6LwBE.jpg?scale-down-to=2048"
-                  alt="Eye"
+                  src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1200&q=85"
+                  alt="Medium Format Lens Detail"
                   className="h-[240px] w-full object-cover sm:h-[300px] lg:h-[340px]"
                 />
               </div>
               <div className="overflow-hidden rounded-[10px] bg-[#161616]">
                 <img
-                  src="https://framerusercontent.com/images/DkEgnG42mdSbssjiw3COyhe4APQ.jpeg"
-                  alt="Car Top Shot"
+                  src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=85"
+                  alt="Sports Car Studio Lighting"
                   className="h-[240px] w-full object-cover sm:h-[300px] lg:h-[340px]"
                 />
               </div>

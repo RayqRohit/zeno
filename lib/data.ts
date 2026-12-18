@@ -18,529 +18,505 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
-    slug: "seventy-seven",
-    title: "Seventy Seven",
-    category: "Portfolio",
-    year: "2022",
-    date: "February 12, 2022",
-    client: "Clive Quinn",
-    duration: "3 - 4 Weeks",
+    slug: "neon-solitude",
+    title: "Neon Solitude",
+    category: "Commercial Film",
+    year: "2025",
+    date: "February 12, 2025",
+    client: "Aether Motors",
+    duration: "3 Weeks",
     summary:
-      "Seventy Seven is a bold, minimal garage portfolio showcasing projects with striking visuals. Ideal for designers and creators seeking a sleek, impactful presence.",
+      "A nocturnal 60-second commercial film shot on ARRI Alexa 35, capturing electric hypercars slicing through rain-soaked Tokyo streets.",
     coverImage:
-      "https://framerusercontent.com/images/dDIcbbzjaYqXw6P9Sb6Y8Lvpjg.jpg",
+      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=85",
     heroImage:
-      "https://framerusercontent.com/images/Hta1mS2iTa9a0rYeUimvtVtKd8.jpg",
+      "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1600&q=85",
     gallery: [
-      "https://framerusercontent.com/images/Nk305ZRev9eujha7nvG5txFErmc.jpg",
-      "https://framerusercontent.com/images/SYJRU2VMW72qgR0VAyaK809FE.jpg",
-      "https://framerusercontent.com/images/whGGMkC3B05I3SAJQADG55bj5kE.jpg",
+      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=1200&q=85",
     ],
     research:
-      "Research is the cornerstone of innovation and progress, involving the systematic investigation of questions, problems, or phenomena to uncover new knowledge or insights. It enables us to validate theories, develop solutions, and deepen our understanding of the world.",
+      "Pre-production began with location scouting across Shinjuku and Shibuya at 2 AM, mapping wet asphalt reflections and sodium-vapor street lighting for natural anamorphic flares.",
     design:
-      "Design plays a crucial role in shaping perceptions and creating memorable experiences. A well-crafted design not only communicates ideas effectively but also evokes emotions, captures attention, and builds trust. From striking visuals to thoughtful layouts, every element of design contributes to telling a unique story.",
+      "We paired Cooke Anamorphic/i lenses with a custom teal-and-amber LUT in DaVinci Resolve to preserve deep shadow detail while letting neon highlights bloom.",
     development:
-      "Seventy Seven is meticulously crafted with cutting-edge web technologies to ensure a seamless user experience. The portfolio is built for speed, responsiveness, and adaptability across devices, making it accessible to all audiences. Every detail, from interactive elements to smooth animations, has been carefully optimized to create an engaging and modern digital showcase.",
+      "Shot on a Russian Arm tracking vehicle at 120fps, followed by 5.1 spatial sound design and frame-accurate motion-control transitions.",
     concept:
-      "The concept centers around minimalist brutalism paired with high-contrast automotive photography, letting each build breathe inside a structured architectural grid.",
+      "Minimalist brutalism in motion—letting silence, engine resonance, and wet-street reflections tell the story without a single line of voiceover.",
   },
   {
-    slug: "scrambler",
-    title: "Scrambler",
-    category: "Photography",
+    slug: "monochrome-echo",
+    title: "Monochrome Echo",
+    category: "Editorial Photography",
     year: "2024",
-    date: "September 12, 2024",
-    client: "Tom Jason",
-    duration: "3 - 4 Weeks",
+    date: "September 18, 2024",
+    client: "Vogue Noir",
+    duration: "2 Weeks",
     summary:
-      "A bold and dynamic portfolio showcasing the rugged charm of custom-built motorcycles. Perfect for riders and enthusiasts looking to highlight their unique journey.",
+      "A high-contrast black-and-white fashion editorial exploring architectural silhouettes, harsh studio strobes, and raw human movement.",
     coverImage:
-      "https://framerusercontent.com/images/JgEpdaKOH8MWK0dsFYloEuWQA.jpg",
+      "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1400&q=85",
     heroImage:
-      "https://framerusercontent.com/images/hbdmndImoYRamsih9aVwm77Jjo.jpg",
+      "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1600&q=85",
     gallery: [
-      "https://framerusercontent.com/images/PID3UX0yBb4HZClWjOsWEZBUiM.jpg",
-      "https://framerusercontent.com/images/ZAKn66pOGyVPy2CB0Epj5oVc4.jpg",
-      "https://framerusercontent.com/images/lP1dGbCumt2R9f9YpF5PFW5Jhs.jpg",
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1483985988655-71728e1935b8?auto=format&fit=crop&w=1200&q=85",
     ],
     research:
-      "The Scrambler portfolio project delves into the essence of rugged design, drawing inspiration from the adventurous spirit of off-road motorcycling. Extensive research includes studying vintage and modern scrambler bike aesthetics, understanding the preferences of riding enthusiasts, and analyzing trends in motorcycle culture.",
+      "Inspired by 1990s silver-gelatin darkroom prints, we tested medium-format digital backs alongside Profoto hard reflectors to achieve razor-sharp shadow edges.",
     design:
-      "With bold typography, a raw color palette, and immersive visuals, the layout is tailored to highlight custom motorcycles, showcase craftsmanship, and evoke a sense of thrill. Its intuitive navigation and responsive design ensure an engaging experience across all devices, making it ideal for riders who want their portfolio to leave a lasting impression.",
+      "Every frame was composed inside a strict 4:5 architectural grid, balancing negative space with sculptural garment folds.",
     development:
-      "The design integrates high-quality imagery, detailed project descriptions, and interactive elements to bring the rider's journey to life. From showcasing unique designs and modifications to sharing personal stories of each build, the portfolio is tailored to make a lasting impact.",
+      "Tethered live-capture workflow with on-set art direction, followed by custom film-grain emulation and archival print mastering.",
     concept:
-      "Every project within the portfolio tells a unique story, from the design process to the final ride. The layout focuses on showcasing the craftsmanship, detailing, and innovation behind each bike, offering a powerful visual experience for riders, builders, and enthusiasts alike.",
+      "Stripping away color forces the viewer to focus on posture, texture, and light—turning each portrait into a living sculpture.",
   },
   {
-    slug: "zudio-garage",
-    title: "Zudio Garage®",
-    category: "Business",
-    year: "2023",
-    date: "April 3, 2023",
-    client: "David Piagure",
-    duration: "3 - 4 Weeks",
+    slug: "after-hours-tour",
+    title: "After Hours Tour",
+    category: "Music Video",
+    year: "2024",
+    date: "November 4, 2024",
+    client: "Kairo & The Echoes",
+    duration: "4 Weeks",
     summary:
-      "Zudio is a sleek and modern garage portfolio showcasing innovative automotive designs. With its bold layout, it's the perfect space for enthusiasts and builders to display their work.",
+      "A 4-minute narrative music video and live tour documentary filmed across three continents with handheld 16mm and RED V-Raptor.",
     coverImage:
-      "https://framerusercontent.com/images/h3KeQCZx6YUlMZeOcfLNerruCyU.jpg",
+      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1400&q=85",
     heroImage:
-      "https://framerusercontent.com/images/h3KeQCZx6YUlMZeOcfLNerruCyU.jpg",
+      "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1600&q=85",
     gallery: [
-      "https://framerusercontent.com/images/eRPppYR9YKt0AHg3XrfefL5FqDM.jpg",
-      "https://framerusercontent.com/images/lP99x5yXsIyvtBT5kNvxYh7iwU.jpg",
-      "https://framerusercontent.com/images/2Uqr6hRCAWJYsUEnVkP4na7yQ.jpg",
+      "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=1200&q=85",
     ],
     research:
-      "Zudio explores the intersection of automotive design and innovation, providing a platform to research cutting-edge garage projects, custom builds, and engineering solutions. This portfolio serves as a hub for those passionate about the evolution of car culture, from conceptual designs to functional masterpieces.",
+      "Embedded with the band for 14 days on the road to capture unscripted backstage tension, soundchecks, and sold-out arena energy.",
     design:
-      "The visual language combines dark industrial surfaces, crisp technical typography, and full-bleed studio photography that highlights every curve and mechanical detail.",
+      "Blended gritty Kodak Vision3 500T 16mm film scans with crisp 8K digital stage footage for a visceral, rhythmic visual contrast.",
     development:
-      "Engineered for ultra-fast load times and fluid scroll transitions, Zudio Garage® delivers a seamless browsing experience across desktop and mobile viewports.",
+      "Edited to the exact BPM of the master track with custom whip-pan match cuts and analog VHS title cards.",
     concept:
-      "Built as a digital showroom for bespoke automotive engineering, balancing technical credibility with editorial storytelling.",
+      "Capturing the raw duality of touring—the deafening roar of 20,000 fans versus the quiet isolation of a 4 AM tour bus.",
   },
   {
-    slug: "flakestake",
-    title: "Flakestake",
-    category: "Marketplace",
-    year: "2023",
-    date: "July 1, 2023",
-    client: "Christian Clay",
-    duration: "3 - 4 Weeks",
+    slug: "horizon-expedition",
+    title: "Horizon Expedition",
+    category: "Brand Documentary",
+    year: "2024",
+    date: "June 21, 2024",
+    client: "Nordic Peak Gear",
+    duration: "5 Weeks",
     summary:
-      "Flakestake is a dynamic basketball team portfolio showcasing player stats, and match highlights. It blends sleek visuals with interactive features for an immersive experience.",
+      "An alpine documentary following mountaineers across Icelandic glaciers to test extreme-weather outerwear in sub-zero conditions.",
     coverImage:
-      "https://framerusercontent.com/images/7hPo6r1ptuNISyOzYBdu8c3owo.jpg",
+      "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1400&q=85",
     heroImage:
-      "https://framerusercontent.com/images/HoecnF4hmRparmVSn8hZFirvSgk.jpg",
+      "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=85",
     gallery: [
-      "https://framerusercontent.com/images/7FCMY4QkZYvVhYoPrEf06kzfOg.jpg",
-      "https://framerusercontent.com/images/S7B4wvwD1JICr12tpPUX1zySYc.jpg",
-      "https://framerusercontent.com/images/7hPo6r1ptuNISyOzYBdu8c3owo.jpg",
+      "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1200&q=85",
     ],
     research:
-      "Deep dive into sports fan engagement, real-time stat visualization, and high-energy editorial layouts tailored for athletic brands and marketplaces.",
+      "Weather-sealed cinema rigs and FPV cinema drones were tested at -18°C to ensure zero battery drop-off during dawn summit pushes.",
     design:
-      "Flakestake's design is built to emphasize the energy and passion of the game. The homepage features bold visuals with an action-packed aesthetic, capturing the essence of basketball through high-quality imagery and dynamic animations. Interactive player profiles highlight key stats and milestones.",
+      "Wide-angle 14mm vistas contrasted with intimate close-ups of frost, breath, and technical fabric textures.",
     development:
-      "Flakestake is a cutting-edge portfolio designed to elevate the online presence of a basketball team. The platform integrates dynamic features such as real-time player statistics, team achievements, match highlights, and upcoming events, offering an engaging experience for fans, sponsors, and media.",
+      "Delivered as a 12-minute hero documentary, 15 vertical social cutdowns, and a 40-image print campaign.",
     concept:
-      "Flakestake is a cutting-edge basketball team portfolio designed to highlight the essence of a team's performance, history, and future aspirations.",
+      "Nature as the ultimate proving ground—authentic storytelling where the environment dictates every frame.",
   },
   {
     slug: "rural-arena",
     title: "Rural Arena",
-    category: "Web Design",
-    year: "2022",
-    date: "September 16, 2025",
-    client: "Lee Clinton",
-    duration: "3 - 4 Weeks",
+    category: "Sports Documentary",
+    year: "2024",
+    date: "August 14, 2024",
+    client: "Apex Athletics",
+    duration: "4 Weeks",
     summary:
-      "Rural Arena is a personal portfolio showcasing creative work inspired by rural arena and aesthetics. It blends modern design with natural elements to highlight unique projects.",
+      "A raw, dust-soaked short documentary capturing small-town stadium nights, floodlit training sessions, and the grit of grassroots athletes.",
     coverImage:
-      "https://framerusercontent.com/images/Bw2AqEPPasNjK5QoYFfYTYHloU.jpg",
+      "https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1400&q=85",
     heroImage:
-      "https://framerusercontent.com/images/PPssE0HbvnXXorVRGVDToZ7pVg.jpg",
+      "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1600&q=85",
     gallery: [
-      "https://framerusercontent.com/images/QnZBPof5vfv0uXP4j5rwc5Lum4.jpg",
-      "https://framerusercontent.com/images/priUeRgHog6g0xcVriYGaUjeM.jpg",
-      "https://framerusercontent.com/images/Bw2AqEPPasNjK5QoYFfYTYHloU.jpg",
+      "https://images.unsplash.com/photo-1526676037777-05a232554f77?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1200&q=85",
     ],
     research:
-      "Exploring organic textures, rural architectural forms, and calm editorial pacing to create a grounded digital portfolio.",
+      "We spent two weeks embedded with local track and field athletes across rural Texas, scouting floodlit dirt tracks and weathered bleachers at dusk.",
     design:
-      "Rural Arena is a space where creativity meets simplicity, inspired by the beauty of rural environments. The design focuses on clean, minimal layouts that emphasize natural textures, earthy tones, and authentic craftsmanship.",
+      "Shot on ARRI Alexa 35 with vintage Super Baltar primes to preserve natural halation around stadium floodlights and warm skin tones.",
     development:
-      "Rural Arena is a personal portfolio project that celebrates the beauty and simplicity of rural life through modern design principles. With a focus on blending rustic charm with contemporary aesthetics, this portfolio highlights the creator's diverse skill set.",
+      "Delivered as an 8-minute hero documentary with spatial crowd-ambience sound design and 4:5 vertical athlete portraits.",
     concept:
-      "By fusing natural elements, earthy tones, and traditional aesthetics with contemporary layouts, this portfolio aims to bridge the gap between nature and digital creativity.",
+      "Celebrating the quiet, unglamorous hours before the spotlight—where every sprint in the dust feels monumental.",
   },
 ];
 
 export const APPROACH_PHASES = [
   {
     number: "01",
-    title: "Discover and Analysis",
-    description: "Discover opportunities and refine strategies for decisions.",
+    title: "Pre-Production",
+    description:
+      "Every frame starts on paper. We craft treatments, moodboards, storyboards, and shot lists, locking in locations, casting, and lighting setups before a single camera rolls.",
+    badges: ["Creative Treatment", "Storyboarding", "Location Scouting"],
     images: [
-      "https://framerusercontent.com/images/My7SNbGqP7RXWC7NQ2gn0m4yxl8.png",
-      "https://framerusercontent.com/images/lQJ6q0QJYyTWboBcFRZQhAcixR4.png",
-      "https://framerusercontent.com/images/30SgNEcdoaIQjP9SX778MdNs1o.png",
+      "https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=85",
     ],
   },
   {
     number: "02",
-    title: "Design and Implement",
-    description: "Design and implement solutions to transform ideas.",
+    title: "Production & Shoot",
+    description:
+      "On set, our directors, cinematographers, and gaffers execute with precision—using cinema-grade optics, controlled lighting, and agile camera movement to capture raw emotion.",
+    badges: ["Cinema Direction", "8K RAW Capture", "Studio & On-Location"],
     images: [
-      "https://framerusercontent.com/images/GsvUhduUuKpqabW4bstAZkXg2I.png",
-      "https://framerusercontent.com/images/mdHohhCEac2dy5qj6Hz8xLx3o.png",
-      "https://framerusercontent.com/images/3l7cpJjfC1VLeRWLg54tkWCEA.png",
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1518135714426-c18f5ffb6f4d?auto=format&fit=crop&w=900&q=85",
     ],
   },
   {
     number: "03",
-    title: "Deliver and Monitor",
-    description: "Ensure efficient execution and performance tracking.",
+    title: "Post & Delivery",
+    description:
+      "In the edit suite, we shape rhythm, sound, and color. From offline assembly and custom sound design to theatrical DaVinci Resolve color grading and multi-format delivery.",
+    badges: ["Editorial & VFX", "Color Grading", "Master Delivery"],
     images: [
-      "https://framerusercontent.com/images/dfa6kXeZNdp07AUexK86lC0Av1Q.png",
-      "https://framerusercontent.com/images/aBDs4HUqRid8nL96E0hRXrwJBRg.png",
-      "https://framerusercontent.com/images/uNKtEHPNTpmZAxn4jjdzE9O6BU.png",
+      "https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=85",
     ],
   },
 ];
 
 export const BRAND_LOGOS = [
-  "https://framerusercontent.com/images/zIfO5g3DDZMw5Q5JWjdwdOwGvQ.svg",
-  "https://framerusercontent.com/images/XCIjgkXQSAL2tBuBCVl0iCQ3f8.svg",
-  "https://framerusercontent.com/images/cvEnno2qDLY6UgjGdgWBYcOEjI.svg",
-  "https://framerusercontent.com/images/41dUtJptsfP9sTgFNyEieWCEWQ.svg",
-  "https://framerusercontent.com/images/0PuWrOCAFF5wN7gQqRHuJPItGM.svg",
+  "AETHER",
+  "VOGUE NOIR",
+  "NORDIC PEAK",
+  "SONY MUSIC",
+  "LEICA LABS",
+  "KAIRO",
 ];
 
 export const SERVICES = [
   {
-    title: "Full Website Sprint",
-    subtitle: "Effortless Execution, Rapid Results",
-    image: "https://framerusercontent.com/images/h3KeQCZx6YUlMZeOcfLNerruCyU.jpg?scale-down-to=512",
+    number: "01",
+    title: "Commercial Film Production",
+    subtitle: "Campaigns & Brand Spots",
+    image:
+      "https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=85",
+    description:
+      "End-to-end production for brand campaigns, product launches, and television spots—from concept and casting to cinema-grade shooting and final theatrical master.",
     checklist: [
-      "PRICING STARTS AT $3,999",
-      "KICKOFF & PLANNING",
-      "DESIGN & PROTOTYPING",
-      "DEVELOPMENT & TESTING",
-      "LAUNCH & OPTIMIZATION",
+      "Hero Brand Films (30s–90s)",
+      "Social Cutdowns (9:16 & 4:5)",
+      "Script & Storyboard Development",
+      "Full Crew & Equipment Package",
     ],
   },
   {
-    title: "Motion Design",
-    subtitle: "Interaction Design, Usability Audits",
-    image: "https://framerusercontent.com/images/JgEpdaKOH8MWK0dsFYloEuWQA.jpg?scale-down-to=512",
+    number: "02",
+    title: "Editorial & Brand Photography",
+    subtitle: "Medium Format Stills",
+    image:
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=85",
+    description:
+      "High-contrast, magazine-ready photography for fashion houses, automotive brands, and lifestyle campaigns—shot on medium format with bespoke lighting design.",
     checklist: [
-      "PRICING STARTS AT $1,999",
-      "MOTION STORYBOARDING",
-      "MICRO-INTERACTIONS",
-      "SCROLL CHOREOGRAPHY",
-      "PERFORMANCE TUNING",
+      "Lookbooks & Campaign Stills",
+      "Studio & Location Portraits",
+      "High-End Retouching",
+      "Print & Digital Licensing",
     ],
   },
   {
-    title: "Full Design Package",
-    subtitle: "Logo creation, typography, materials",
-    image: "https://framerusercontent.com/images/dDIcbbzjaYqXw6P9Sb6Y8Lvpjg.jpg?scale-down-to=512",
+    number: "03",
+    title: "Music Videos & Live Visuals",
+    subtitle: "Narrative & Tour Films",
+    image:
+      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1000&q=85",
+    description:
+      "Visual storytelling for recording artists and labels. We blend narrative direction, performance lighting, and dynamic camera choreography to make tracks unforgettable.",
     checklist: [
-      "PRICING STARTS AT $2,999",
-      "BRAND DISCOVERY",
-      "LOGO & WORDMARK",
-      "TYPOGRAPHY & COLORS",
-      "BRAND GUIDELINES",
+      "Narrative Music Videos",
+      "Tour & Concert Documentaries",
+      "Stage Backdrop Visuals",
+      "16mm & Digital Hybrid Shoots",
     ],
   },
   {
-    title: "React Development",
-    subtitle: "Full Website Development",
-    image: "https://framerusercontent.com/images/7hPo6r1ptuNISyOzYBdu8c3owo.jpg?scale-down-to=512",
+    number: "04",
+    title: "Post-Production & Color Grading",
+    subtitle: "DaVinci Resolve & Sound",
+    image:
+      "https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=1000&q=85",
+    description:
+      "Dedicated offline/online editing, DaVinci Resolve color grading, motion graphics, and spatial sound mixing to elevate raw footage into a cohesive cinematic piece.",
     checklist: [
-      "PRICING STARTS AT $4,499",
-      "NEXT.JS ARCHITECTURE",
-      "RESPONSIVE UI BUILD",
-      "CMS INTEGRATION",
-      "SEO & DEPLOYMENT",
-    ],
-  },
-  {
-    title: "Web Design",
-    subtitle: "Figma File, Sketch File",
-    image: "https://framerusercontent.com/images/Bw2AqEPPasNjK5QoYFfYTYHloU.jpg?scale-down-to=512",
-    checklist: [
-      "PRICING STARTS AT $1,499",
-      "WIREFRAMING & UX",
-      "COMPONENT LIBRARY",
-      "RESPONSIVE BREAKPOINTS",
-      "FIGMA / SKETCH HANDOFF",
+      "DaVinci Resolve Color Grading",
+      "Sound Design & 5.1 Mixing",
+      "VFX & Clean-Up",
+      "DCP & Broadcast Mastering",
     ],
   },
 ];
 
 export const VISION_IMAGES = [
-  "https://framerusercontent.com/images/R84IjjWIM9LGPSTUT6xDg5XHh4.jpg",
-  "https://framerusercontent.com/images/OATXG2GnXto6ab0AfvxOG7cKU.jpg",
-  "https://framerusercontent.com/images/tFHhhUtMBpyKrQOMIiUcurylcQ.jpg",
-  "https://framerusercontent.com/images/4GeZH9tDnTqh21vfDk8tqPUurU.jpg",
-  "https://framerusercontent.com/images/5Vg5yv5EupF47u9k0JSlIej05kk.jpg",
-  "https://framerusercontent.com/images/TwPnCUkRbYkKlfJL4ZCaWKgdY.jpg",
+  "https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=85",
+  "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1000&q=85",
+  "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=85",
+  "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=1000&q=85",
+  "https://images.unsplash.com/photo-1500462918059-b1a0cb512f1d?auto=format&fit=crop&w=1000&q=85",
 ];
 
 export const STATS = [
-  { value: 120, suffix: "+", label: "Global Clients" },
-  { value: 14, suffix: "+", label: "years of experience" },
-  { value: 24, suffix: "+", label: "Awards Won" },
-  { value: 99, suffix: "%", label: "Success Rate" },
+  { value: 140, suffix: "+", label: "Commercials & Films Produced" },
+  { value: 8, suffix: "K", label: "Cinema RAW Workflow" },
+  { value: 18, suffix: "", label: "International Film & Photo Awards" },
+  { value: 99, suffix: "%", label: "On-Time Master Delivery" },
 ];
 
 export const EXPERIENCES = [
   {
-    company: "Clavmen Studio",
-    role: "Senior UX Designer",
-    period: "2022 - Present",
+    role: "Lead Production Partner",
+    company: "Aether Motors",
+    period: "2023 – Present",
     description:
-      "Clavmen inspires creativity and makes learning piano fun. The sleek, lightweight body fits easily into gig bags for portability.",
+      "Directed global launch films and nocturnal automotive stills across Tokyo, Berlin, and Los Angeles.",
   },
   {
-    company: "Losify",
-    role: "Lead Product Designer",
-    period: "2013 – 2022",
+    role: "Creative Film Studio",
+    company: "Sony Music & Indie Labels",
+    period: "2021 – 2024",
     description:
-      "Fitness and well-being with personalized coaching and innovative wellness solutions.",
+      "Produced 25+ music videos, album cover shoots, and live tour documentaries with over 80M combined views.",
   },
   {
-    company: "Gamadias",
-    role: "Junior Ux Designer",
-    period: "2012 – 2013",
+    role: "Editorial Photography",
+    company: "Vogue Noir & Apparel",
+    period: "2020 – 2023",
     description:
-      "Gaming Experiences with Innovative Technology and Unparalleled Performance.",
-  },
-  {
-    company: "Freelance",
-    role: "Web Designer",
-    period: "2010 - 2012",
-    description:
-      "Bringing creativity, technical expertise, and a passion for design to every project.",
+      "Crafted seasonal monochrome lookbooks and studio portrait series for emerging luxury fashion houses.",
   },
 ];
 
 export const EXPERIENCE_SLIDER_IMAGES = [
-  "https://framerusercontent.com/images/xcxQQ1waNtZJqJFNv1uOoAOs.jpg",
-  "https://framerusercontent.com/images/CkRGbZ3Tef83yc5ibFgim9s6w.jpg",
-  "https://framerusercontent.com/images/JwJTxroeEh0a7U32iDMSI6d6R8.jpg",
-  "https://framerusercontent.com/images/VX1rSkalWuRIsRIh7yoySMaSpWU.jpg",
+  "https://images.unsplash.com/photo-1518135714426-c18f5ffb6f4d?auto=format&fit=crop&w=1000&q=85",
+  "https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=1000&q=85",
+  "https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1000&q=85",
 ];
 
 export const AWARDS = [
   {
-    org: "CSS DESIGN AWARD",
-    title: "Honourable Mention",
-    year: "2024",
-    description:
-      "This portfolio won a award for its unique classic makintosh style theme it is one of the digital portfolio.",
-  },
-  {
-    org: "AWWWARDS",
-    title: "Site of the day",
-    year: "2023",
-    description:
-      "Epic is a creative portfolio built by framer and it is very futuristic horizontal scrolling portfolio have its different character.",
-  },
-  {
-    org: "FRAMER",
-    title: "Site of the year",
     year: "2025",
+    title: "Vimeo Staff Pick",
+    project: "Neon Solitude",
+    org: "Vimeo",
     description:
-      "I built a site for one of the world class watch brand it is featured in framer awards and won a minimal style award.",
+      "Selected for standout nocturnal cinematography and anamorphic visual pacing.",
+  },
+  {
+    year: "2024",
+    title: "Best Cinematography",
+    project: "Horizon Expedition",
+    org: "Banff Mountain Film",
+    description:
+      "Recognized for extreme-weather alpine filmmaking in sub-zero Icelandic conditions.",
+  },
+  {
+    year: "2024",
+    title: "Gold — Commercial Direction",
+    project: "Aether Launch",
+    org: "Ciclope Festival",
+    description:
+      "Awarded for seamless integration of Russian Arm tracking shots and spatial sound.",
+  },
+  {
+    year: "2023",
+    title: "Editorial Series of the Year",
+    project: "Monochrome Echo",
+    org: "IPA Awards",
+    description:
+      "Honored for high-contrast medium-format fashion portraiture and darkroom craft.",
   },
 ];
 
 export const PRICING_PLANS = [
   {
-    name: "Starter Plan",
-    monthly: 499,
-    annual: 399,
+    name: "Studio Session",
+    monthly: 2400,
+    annual: 2000,
+    pro: false,
+    includedCount: 3,
+    description:
+      "Ideal for artists, founders, and lookbooks needing crisp studio photography or a focused reel.",
+    features: [
+      "4-Hour Studio & Lighting Setup",
+      "Director of Photography + Gaffer",
+      "25 Retouched High-Res Stills",
+      "48-Hour Rush Preview Gallery",
+    ],
+  },
+  {
+    name: "Commercial Production",
+    monthly: 7500,
+    annual: 6400,
+    pro: true,
+    includedCount: 4,
+    description:
+      "Our flagship package for brands launching a product film, commercial spot, or music video.",
+    features: [
+      "Full 10-Hour Cinema Production",
+      "ARRI / RED 8K Camera Package",
+      "60s Hero Film + 3 Social Cutdowns",
+      "DaVinci Resolve Color & Sound Mix",
+    ],
+  },
+  {
+    name: "Creative Retainer",
+    monthly: 14000,
+    annual: 11900,
     pro: false,
     includedCount: 4,
     description:
-      "Our basic pricing plan is designed to offer extra-ordinary value and features.",
+      "Ongoing visual direction, monthly shoot days, and post-production for fast-moving brands.",
     features: [
-      "All templates unlocked",
-      "Unlimited requests",
-      "Unlimited revisions",
-      "Project management",
-      "Access to all services",
-      "Pause or cancel anytime",
-      "Email support",
-    ],
-  },
-  {
-    name: "Growth Plan",
-    monthly: 799,
-    annual: 649,
-    pro: true,
-    includedCount: 5,
-    description:
-      "Our pro pricing plan is designed for a businesses with advanced features.",
-    features: [
-      "All templates unlocked",
-      "Unlimited requests",
-      "Unlimited revisions",
-      "Project management",
-      "Access to all services",
-      "Pause or cancel anytime",
-      "Email support",
-    ],
-  },
-  {
-    name: "Premium Plan",
-    monthly: 1299,
-    annual: 999,
-    pro: false,
-    includedCount: 7,
-    description:
-      "Our plus pricing plan is designed for a corporate with premium support.",
-    features: [
-      "All templates unlocked",
-      "Unlimited requests",
-      "Unlimited revisions",
-      "Project management",
-      "Access to all services",
-      "Pause or cancel anytime",
-      "Email support",
+      "2 Full Shoot Days Per Month",
+      "Dedicated Creative Director",
+      "Unlimited Social & Ad Cutdowns",
+      "Priority Edit & Color Suite Access",
     ],
   },
 ];
 
 export const STACK_TOOLS = [
   {
-    name: "FRAMER",
-    role: "Web design platform",
-    metric: "95%",
-    description:
-      "The internet is your canvas. Framer is where design and publish stunning sites based in Amsterdam.",
-    image:
-      "https://framerusercontent.com/images/xcxQQ1waNtZJqJFNv1uOoAOs.jpg",
+    name: "ARRI Alexa 35",
+    role: "Cinema Camera",
+    metric: "4.6K RAW",
+    description: "17 stops of dynamic range for unmatched skin tones and highlight roll-off.",
   },
   {
-    name: "Figma",
-    role: "Design Tool",
-    metric: "98%",
-    description:
-      "Figma is a collaborative web application for design with additional offline features for macOS and Windows.",
-    image:
-      "https://framerusercontent.com/images/CkRGbZ3Tef83yc5ibFgim9s6w.jpg",
+    name: "RED V-Raptor 8K",
+    role: "High-Speed RAW",
+    metric: "120 FPS",
+    description: "8K VV sensor for ultra-sharp commercial slow motion up to 120fps.",
   },
   {
-    name: "Javascript",
-    role: "front end development",
-    metric: "92%",
-    description:
-      "JavaScript, often abbreviated as JS, is a programming language and technology alongside HTML and CSS.",
-    image:
-      "https://framerusercontent.com/images/JwJTxroeEh0a7U32iDMSI6d6R8.jpg",
+    name: "Cooke Anamorphic",
+    role: "Cinema Optics",
+    metric: "2.39:1",
+    description: "Signature oval bokeh and organic warmth for theatrical widescreen framing.",
   },
   {
-    name: "Apple",
-    role: "Macbook Pro",
-    metric: "M4",
-    description:
-      "Apple Inc. is an American multinational tech company headquartered in California, in Silicon Valley.",
-    image:
-      "https://framerusercontent.com/images/VX1rSkalWuRIsRIh7yoySMaSpWU.jpg",
+    name: "DaVinci Resolve",
+    role: "Color & Finishing",
+    metric: "ACEScct",
+    description: "Studio-grade color grading, film emulation, and HDR mastering.",
+  },
+  {
+    name: "Hasselblad X2D",
+    role: "Medium Format",
+    metric: "100 MP",
+    description: "100MP medium-format stills for billboard and gallery-scale prints.",
+  },
+  {
+    name: "Profoto Pro-11",
+    role: "Studio Lighting",
+    metric: "2400 Ws",
+    description: "Freeze-action strobe precision for high-speed fashion and product shoots.",
   },
 ];
 
 export const TESTIMONIALS = [
   {
-    name: "Rick O'connell",
-    role: "Gameplay Programmer, Microsoft",
     quote:
-      '"I was amazed by how intuitive and user-friendly everything felt. It\'s clear their designers obsess over every pixel, every transition, to create experiences that delight"',
+      "Klyro turned a two-line brief into the most-watched launch film in our company's history. Their eye for light and pacing is unmatched.",
+    name: "Marcus Vance",
+    role: "VP of Brand, Aether Motors",
     avatar:
-      "https://framerusercontent.com/images/seEwpz5cPd217YXOWnnDJmEN9cc.jpg",
-    logo: "https://framerusercontent.com/images/rbyah1KfFILgSyqkvSCP7m1lENA.svg",
+      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=85",
+    logo: "AETHER",
   },
   {
-    name: "Ellie sattler",
-    role: "Visual Designer, Bose",
     quote:
-      '"I hired grey to redesign my company\'s website. The process was smooth and easy. They listened to all my needs and delivered a site that exceeded my ideas"',
+      "From pre-production moodboards to the final DaVinci color pass, working with Klyro felt effortless. Every frame looks like a cinema still.",
+    name: "Elena Rostova",
+    role: "Creative Director, Vogue Noir",
     avatar:
-      "https://framerusercontent.com/images/wmM20qqnTjuC9hBR1y7Xi8ytm58.jpg",
-    logo: "https://framerusercontent.com/images/oVQPH2n9oBquHCMZ5yHXKwTyg.svg",
+      "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=85",
+    logo: "VOGUE NOIR",
   },
   {
-    name: "Kate Mccalilster",
-    role: "Home Advisor, Apple Inc.",
     quote:
-      '"With grey user-friendly CRM, our sales team can now work smarter, not harder. Deal tracking, reports, traffic - it\'s all automated and accessible in one place."',
+      "They captured our entire arena tour without ever getting in the way—and delivered a documentary that gave our fans chills.",
+    name: "Kairo",
+    role: "Recording Artist",
     avatar:
-      "https://framerusercontent.com/images/4uPwYzqbqkMg9GbWQ1AtACS0bTA.jpg",
-    logo: "https://framerusercontent.com/images/N2H1r9tJg4F3PScC9UjipDKeY.svg",
-  },
-  {
-    name: "Anne Weying",
-    role: "Cloud Sales Executive, AMD",
-    quote:
-      '"we\'ve seen increase in site traffic, lead generation, and sales. I can\'t recommend greyola enough. he truly transformed our website and design!"',
-    avatar:
-      "https://framerusercontent.com/images/3H1oi68O9SQYJGq1kE0qE33ld0.jpg",
-    logo: "https://framerusercontent.com/images/3gzDWkIG22A2aDGPS4ZXeuAQI.svg",
-  },
-  {
-    name: "Eddie Brock",
-    role: "Design Manager, HBO",
-    quote:
-      '"Grey expert developer took my Photoshop files and turned them into pixel-perfect, responsive websites. The clean, made my designs really shine."',
-    avatar:
-      "https://framerusercontent.com/images/d0DzUOBxnGSgNE2puaQMBmYLES4.jpg",
-    logo: "https://framerusercontent.com/images/ecbXILYBAqm21sFw8tVAdzIcQ.svg",
-  },
-  {
-    name: "John Fitzgerald",
-    role: "Division Manager, Airbus",
-    quote:
-      '"I was impressed by His designer\'s ability to grasp my vision and bring it to digital life. The site they optimizing user experience and functionality."',
-    avatar:
-      "https://framerusercontent.com/images/3tl4gUvQLRwiy11mMw4kJOopYGQ.jpg",
-    logo: "https://framerusercontent.com/images/y9qvzXJ2h4DEQFWsFecqhD90Q.svg",
+      "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=85",
+    logo: "SONY MUSIC",
   },
 ];
 
 export const FAQS = [
   {
     number: "01",
-    question: "What do I need to get started?",
+    question: "How far in advance should we book a shoot with Klyro?",
     answer:
-      "Simply share your project goals, brand assets (if any), and timeline via the contact form. We will kick off with a discovery call to align on scope and deliverables.",
+      "For commercial productions and music videos, we recommend reaching out 3–4 weeks ahead so we have time for treatments, casting, and location permits. Studio portrait sessions can often be booked within 5–7 days.",
   },
   {
     number: "02",
-    question: "What kind of customization is available?",
+    question: "Do you travel for on-location shoots?",
     answer:
-      "Every layout, typography scale, color token, interaction, and CMS collection can be tailored to match your brand identity and business needs.",
+      "Yes. While our main studio is based in Los Angeles, our crew regularly flies worldwide with compact cinema packages for brand documentaries, automotive shoots, and destination campaigns.",
   },
   {
     number: "03",
-    question: "How easy is it to edit for beginners?",
+    question: "What is included in your post-production workflow?",
     answer:
-      "Everything is structured with clean, modular components and intuitive content fields so updating text, images, and case studies takes only a few clicks.",
+      "Every video package includes offline/online editing, custom sound design and mixing, licensed music or original score coordination, and theatrical color grading in DaVinci Resolve.",
   },
   {
     number: "04",
-    question: "Let me know more about moneyback guarantee?",
+    question: "Can we hire Klyro for just photography or just color grading?",
     answer:
-      "If we haven't started custom sprint work or you're not satisfied with the initial concept direction, we offer a transparent refund policy within the first 7 days.",
+      "Absolutely. You can book us for standalone editorial photography, full-service film production, or bring us in solely for post-production and color finishing.",
   },
   {
     number: "05",
-    question: "Do I need to know how to code?",
+    question: "How are raw footage and usage rights handled?",
     answer:
-      "Not at all. For Framer builds you can edit visually, and for custom Next.js builds we provide clean content data files and full documentation.",
-  },
-  {
-    number: "06",
-    question: "What will I get after purchasing the template?",
-    answer:
-      "You receive the complete responsive site architecture, all reusable components, smooth animations, and lifetime updates.",
+      "Standard packages include full commercial digital usage rights. Raw 8K camera originals and project files can also be archived or licensed upon request.",
   },
 ];
+
+export interface BlogSection {
+  heading: string;
+  paragraphs: string[];
+  callout?: string;
+  images?: string[];
+}
 
 export interface BlogPost {
   slug: string;
   title: string;
   date: string;
+  shortDate: string;
+  author: string;
+  readTime: string;
+  category: string;
   image: string;
+  heroImage: string;
   alt: string;
   summary: string;
-  content: string[];
+  sections: BlogSection[];
 }
 
 export const BLOG_POSTS: BlogPost[] = [
@@ -548,67 +524,304 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "trend-evolution",
     title: "Trend Evolution",
     date: "August 16, 2024",
+    shortDate: "AUG 16, 2024",
+    author: "William Lee",
+    readTime: "3 mins",
+    category: "Portfolio",
     image: "https://framerusercontent.com/images/wRW3opvzRPDYmTCnHIUuzxKrP0.jpg",
-    alt: "Woman",
+    heroImage: "https://framerusercontent.com/images/oYf9ckp5KyKuooTDqvyZA0tP8I.jpg",
+    alt: "Snow Field",
     summary:
-      "How minimalist Swiss typography, editorial grids, and subtle motion shaped modern digital portfolios over the past decade.",
-    content: [
-      "Digital design has shifted from decorative skeuomorphism toward quiet confidence—where negative space, typographic hierarchy, and intentional pacing do the heavy lifting.",
-      "Across brand systems and interactive web experiences, the strongest work balances restraint with moments of tactile delight: crisp hairline dividers, smooth scroll-linked reveals, and high-contrast editorial layouts.",
-      "Rather than chasing every visual fad, durable creative direction focuses on clarity, rhythm, and emotional resonance that ages gracefully.",
+      "Explore the dynamic shifts in trends over the years, highlighting how cultural, technological, and societal changes influence the way we embrace new ideas. Discover the key drivers behind the evolution of fashion, design, and technology.",
+    sections: [
+      {
+        heading: "The Evolution of Trends From Past to Future",
+        paragraphs: [
+          "Trends are constantly evolving, shaped by the ever-changing landscape of culture, technology, and society. From fashion and design to technology and entertainment, each era introduces new ideas that reflect the collective mindset of its time. As we look back at how trends have transformed over the years, we also get a glimpse of what the future holds, driven by innovation and shifting values. Understanding this evolution allows us to better anticipate what's next, embracing the future while honoring the past.",
+          "Throughout history, trends have emerged as a response to changing needs, technological advancements, and social movements. What was once a groundbreaking idea can quickly become outdated, only to be reinvented years later with a fresh twist. This cyclical nature of trends demonstrates their power to adapt and stay relevant, often influencing multiple industries simultaneously. Whether it's the rise of sustainable fashion or the growing prominence of digital art, trends act as mirrors to the world around us, reflecting our collective desires and fears.",
+        ],
+        callout: "Know more about it on the Greyola Blogs",
+        images: [
+          "https://framerusercontent.com/images/5Dbe6POgfeQvL9KOqOpKKRyo.jpg",
+          "https://framerusercontent.com/images/OfpRlBDs3l4HJ2goeJwo1zD5tas.jpg",
+        ],
+      },
+      {
+        heading: "How the Past Shapes the Future of Design",
+        paragraphs: [
+          "Trends are more than just fleeting moments of popularity—they are a reflection of our ever-changing world. From technological innovations to shifts in societal values, trends evolve in response to the needs and aspirations of each generation. By studying the cyclical nature of these trends, we see how the past influences the present and paves the way for the future. As old trends resurface with modern twists, it becomes clear that the evolution of trends is not just about change, but also about reimagining what has come before to fit new contexts. This continuous cycle shapes everything from design to culture, making it an exciting journey of transformation and reinvention.",
+          "The rapid acceleration of trends today is largely fueled by globalization and digital media. With the click of a button, ideas spread across borders, creating a hyperconnected world where trends emerge and evolve faster than ever before. This gives rise to a new challenge: staying ahead in a landscape of constant change. However, this also offers immense opportunity, as individuals and brands can influence trends on a global scale, driving meaningful conversations and innovations. In a world where trends are in perpetual motion, those who understand their evolution will be best equipped to navigate the future.",
+        ],
+        callout: "Know more about it on the Greyola Blogs",
+        images: [
+          "https://framerusercontent.com/images/tVHtkwYnivvNXBtcTiKYfrJXbfw.jpg",
+        ],
+      },
+      {
+        heading: "The Constant Dance Between Innovation and Tradition",
+        paragraphs: [
+          "Trends are like a dance—constantly shifting between tradition and innovation, moving in and out of popularity. They are a response to both the times and the values of the people, reflecting the cultural and technological milestones of an era. Over time, trends evolve, either reinventing themselves or completely transforming into something new, all while carrying echoes of the past. As each generation shapes its identity, new trends emerge, inspired by the old but often reimagined through a fresh perspective. This ongoing motion creates a unique landscape, where the past informs the future, and the present acts as a bridge between them.",
+          "The fascinating thing about trends is their cyclical nature. What once was thought to be outdated can return in a new form, showing how nostalgia and history play key roles in driving what’s popular. Whether it's the resurgence of vintage clothing or the revival of classic design elements in modern technology, the connection between old and new is undeniable. Each trend tells a story about our collective journey and the changing world around us. The evolution of trends reflects the balance between respecting tradition and embracing innovation, a delicate dance that is constantly being redefined.",
+        ],
+        callout: "Know more about it on the Greyola Blogs",
+      },
     ],
   },
   {
     slug: "artic-gallery",
     title: "Artic Gallery",
     date: "July 12, 2025",
+    shortDate: "JUL 12, 2025",
+    author: "Tom Jason",
+    readTime: "3 mins",
+    category: "Photography",
     image: "https://framerusercontent.com/images/AAMaOnnB9aSb61chc95TeWuJwU.jpg",
+    heroImage: "https://framerusercontent.com/images/AAMaOnnB9aSb61chc95TeWuJwU.jpg",
     alt: "Deer",
     summary:
-      "Curating visual stories from northern landscapes with an emphasis on natural light, stillness, and atmospheric framing.",
-    content: [
-      "Working in cold, overcast climates strips away visual noise and leaves only form, texture, and subtle tonal shifts.",
-      "For Artic Gallery, the goal was to mirror that quiet atmosphere online—letting full-bleed photography breathe inside an unhurried grid.",
-      "Every frame is sequenced to guide the viewer's eye naturally from wide environmental shots to intimate portraits.",
+      "The Arctic Gallery is a captivating exhibition space showcasing contemporary art inspired by the natural beauty and mystique of the Arctic. Through vibrant visuals and innovative installations, it explores themes of environmental change and the icy landscapes.",
+    sections: [
+      {
+        heading: "Exploring the Majestic Beauty of the Arctic",
+        paragraphs: [
+          "The Arctic Gallery offers an immersive experience where art and nature converge, capturing the awe-inspiring landscapes of the Arctic. From stunning visuals of glacial ice to thought-provoking installations, the gallery presents works that reflect the region's untouched beauty and highlight the impact of climate change.",
+          "Through each piece, visitors embark on a journey that not only celebrates the natural world but also raises awareness of the environmental challenges faced by this fragile ecosystem. The Arctic Gallery features both local and international artists, who capture the delicate balance between human activity and the natural environment. Whether through photography, sculpture, or digital media, each artwork invites visitors to reflect on the urgency of conservation efforts. With its diverse collection, the Arctic Gallery stands as a beacon of artistic expression, environmental consciousness, and the powerful role of art in inspiring change.",
+        ],
+        callout: "Know more about it on the Greyola Blogs",
+        images: [
+          "https://framerusercontent.com/images/FUq5n4z0bNZ7frYvnW5QqatOLcQ.jpg",
+          "https://framerusercontent.com/images/sZMhJkMgGmuv4FHz9AOsK7fdGos.jpg",
+        ],
+      },
+      {
+        heading: "The Artistic Exploration of Nature’s Last Frontier",
+        paragraphs: [
+          "The Arctic has long captured the imaginations of artists, explorers, and environmentalists alike. Its unique blend of stunning landscapes, extreme climates, and profound solitude provides an almost mythical canvas for artistic expression. The Arctic Gallery invites visitors to embark on a visual journey that bridges the gap between the artist’s interpretation and the natural world’s raw beauty. Through carefully curated exhibitions, the gallery offers a rare opportunity to experience art in a setting that mirrors the majestic yet fragile environment of the Arctic.",
+          "As visitors step into the gallery, they are greeted with an awe-inspiring collection of artworks—each piece a tribute to the beauty of the Arctic's icy expanses, rugged terrains, and snow-covered mountains. The gallery's collection draws inspiration from the distinctive polar landscapes, portraying not only the quiet serenity of the Arctic but also the dramatic, unpredictable changes driven by global warming. Artists, both indigenous and contemporary, use various media—paintings, sculptures, photography, and digital art—to communicate the complexities of the region, providing visitors with a multifaceted understanding of the Arctic.",
+        ],
+        images: [
+          "https://framerusercontent.com/images/0XK8604sB41i0gGK1c7U8aPmss.jpg",
+        ],
+      },
+      {
+        heading: "Preserving a Fragile World Through Creative Expression",
+        paragraphs: [
+          "In an age where the effects of climate change are becoming increasingly evident, the Arctic stands as one of the most powerful symbols of environmental fragility. The Arctic region, once considered the remote edge of the Earth, has become a focal point for global climate discussions, representing both the majesty of untouched landscapes and the alarming reality of disappearing ecosystems. The Arctic Gallery provides a platform where the beauty and challenges of this iconic region are captured through the lens of art, inviting viewers to witness the Arctic's changing narrative through the eyes of its artists.",
+          "The gallery’s mission is twofold: to celebrate the natural beauty of the Arctic and to highlight the urgency of its preservation. Through the works of artists from around the world, the Arctic Gallery explores the region's ever-changing landscapes, from the frozen expanse of the tundra to the thawing permafrost and melting glaciers.",
+        ],
+      },
     ],
   },
   {
     slug: "positive-energy",
     title: "Positive Energy®",
     date: "November 12, 2023",
+    shortDate: "NOV 12, 2023",
+    author: "David Piagure",
+    readTime: "3 mins",
+    category: "Business",
     image: "https://framerusercontent.com/images/Ib79gTy2MH5by2gIxs0bdviNCU.jpg",
+    heroImage: "https://framerusercontent.com/images/Ib79gTy2MH5by2gIxs0bdviNCU.jpg",
     alt: "Car On Highway",
     summary:
-      "Designing a kinetic brand identity and web flagship built around momentum, clean energy, and forward motion.",
-    content: [
-      "Positive Energy® needed a digital presence that felt fast without feeling chaotic. We anchored the visual language on bold condensed headlines paired with crisp monochrome surfaces.",
-      "By combining editorial storytelling with real-time motion cues, the experience captures the feeling of open-road velocity.",
+      "Positive energy explores the power of cultivating an optimistic mindset and its transformative effects on personal growth. It highlights simple practices to attract and maintain positive vibes in daily life. The blog aims to inspire readers to harness.",
+    sections: [
+      {
+        heading: "A Key to Unlocking Your Full Potential Energy",
+        paragraphs: [
+          "Positive energy is a powerful force that can help you tap into your fullest potential. It’s not just about feeling good but about creating a mindset that attracts success, happiness, and growth. In this blog, we delve deep into the science behind positive energy, exploring how your thoughts, emotions, and actions directly influence the energy you emit. Through cultivating a positive mindset, we can reshape our experiences, relationships, and even our health.",
+          "The blog covers practical tips for harnessing positive energy, such as mindfulness practices, affirmations, gratitude journaling, and surrounding yourself with uplifting people. By understanding and embracing the concept of positive energy, you can break free from limiting beliefs and unlock new possibilities in every aspect of life. The blog also touches upon the role of energy in manifestation and achieving personal goals, urging readers to focus on their vision while maintaining an optimistic outlook. With actionable steps, readers are encouraged to transform their mindset to one that actively attracts success, joy, and fulfillment.",
+        ],
+        images: [
+          "https://framerusercontent.com/images/RuWAVTAHubiEyquDuI0Rm28gyJg.jpg",
+          "https://framerusercontent.com/images/QrNcooUGeHVBhMB3s7qz78EWlc4.jpg",
+        ],
+      },
+      {
+        heading: "The Ripple Effect of Positive Energy",
+        paragraphs: [
+          "Positive energy is contagious. When you radiate positivity, you inspire those around you to do the same, creating a ripple effect that can have lasting impacts on your personal and professional life. This blog explores the concept of the ripple effect and how small acts of kindness, gratitude, and optimism can change the energy of entire environments. The blog discusses the impact of positive energy on our mental health, relationships, and productivity, highlighting how a positive outlook can lead to greater resilience, creativity, and focus.",
+          "It examines how adopting a positive attitude in the face of adversity can change the course of difficult situations, turning them into opportunities for growth and self-improvement. The article also explores how maintaining positive energy attracts abundance, good fortune, and success. Furthermore, it offers practical strategies for infusing positivity into your daily life, such as starting each day with a positive affirmation, practicing acts of kindness, and using visualization techniques to manifest your dreams. Through the power of positive energy, readers will learn how they can inspire others, make meaningful connections, and manifest their greatest desires.",
+        ],
+        images: [
+          "https://framerusercontent.com/images/egHCKncXIaiENzHiKma3myuC6vM.jpg",
+        ],
+      },
+      {
+        heading: "Understanding Its Impact on Your Health and Well-Being",
+        paragraphs: [
+          "Positive energy isn’t just about feeling good emotionally—it has tangible effects on your physical and mental well-being. This blog dives into the science of positive energy, explaining how positive thoughts and emotions can influence your brain chemistry, immune system, and overall health. Research has shown that optimism and a positive mindset can reduce stress, lower blood pressure, and improve heart health. The blog explores the physiological mechanisms behind these changes, such as the release of endorphins and the activation of the parasympathetic nervous system.",
+          "It also discusses the role of positive energy in combating negative emotions like anxiety, depression, and anger, showing how cultivating a positive mindset can lead to greater emotional resilience and mental clarity. Additionally, the blog emphasizes the importance of self-care practices such as exercise, nutrition, and mindfulness in sustaining positive energy.",
+        ],
+      },
     ],
   },
   {
     slug: "xiong-wall",
     title: "Xiong Wall",
     date: "September 12, 2025",
+    shortDate: "SEP 12, 2025",
+    author: "Christian Clay",
+    readTime: "5 Mins",
+    category: "Marketplace",
     image: "https://framerusercontent.com/images/y1cHlwuLZHiEutYKeQ9Q2x2lxg.jpg",
-    alt: "Dog",
+    heroImage: "https://framerusercontent.com/images/EXBUyoUspJUAHdHaAfYbNoZVwQg.jpg",
+    alt: "Dogs Running",
     summary:
-      "Exploring tactile photography, warm human-animal portraits, and stripped-back gallery layouts that put emotion first.",
-    content: [
-      "Great portraiture happens in the unscripted seconds between poses. Xiong Wall celebrates candid expressions captured on medium-format digital and film.",
-      "On the web, removing unnecessary chrome ensures nothing competes with the warmth and immediacy of each photograph.",
+      "The Xiong Wall, an ancient Chinese architectural marvel, is a testament to the ingenuity and strength of early civilizations. This defensive structure once stood as a crucial safeguard against invaders. In this blog, we explore the history, significance, and legacy of the Xiong Wall.",
+    sections: [
+      {
+        heading: "An Ancient Defense Masterpiece and Its Importance",
+        paragraphs: [
+          "The Xiong Wall stands as one of the most remarkable achievements of ancient Chinese military architecture. Built during the early centuries of China’s imperial history, it was not just a physical barrier but a symbol of the foresight and strategic brilliance of its builders. Stretching over vast distances, the wall was part of a broader network of fortifications designed to protect the early Chinese states from the frequent invasions of nomadic tribes from the north, particularly the Xiongnu, who posed a constant threat to China’s stability and prosperity.",
+          "The construction of the Xiong Wall is believed to have been initiated around the 3rd century BCE, during the reign of the Qin Dynasty, but its development spanned centuries, with successive dynasties adding to its length and strength. While the Great Wall of China is more widely known today, the Xiong Wall served a similarly crucial function in the northern regions of the ancient empire. The wall was not just a simple stone structure; it was a highly sophisticated military asset that included watchtowers, garrison stations, and intricate signaling systems. The wall’s strategic importance lay in its ability to delay invasions and offer a stronghold for defending Chinese territory.",
+        ],
+        images: [
+          "https://framerusercontent.com/images/5BxXtpIWutTHhLPefxpStGJo4nI.jpg",
+          "https://framerusercontent.com/images/MqQtGvjYBN9945bIzjBrz03QE.jpg",
+        ],
+      },
+      {
+        heading: "Connecting the Past with the Present",
+        paragraphs: [
+          "The Xiong Wall, an ancient structure that once spanned vast stretches of northern China, is more than just a piece of military architecture. It is a symbol of the enduring connection between China’s ancient past and its present. Built primarily to ward off nomadic invaders, particularly the Xiongnu, the wall was not merely a barrier but a lifeline that helped to define the borders of Chinese civilization for centuries. In this blog, we delve into the historical significance of the Xiong Wall, its role in shaping China's national identity, and the lessons it offers to modern society.",
+          "The history of the Xiong Wall is deeply entwined with the rise of the early Chinese empires. At its height, the wall stretched across much of northern China, forming a defense system that included not only the wall itself but also watchtowers, military stations, and fortresses. The primary goal of the Xiong Wall was to protect the Chinese states from the Xiongnu and other nomadic tribes who frequently raided the border regions. These tribes were formidable due to their speed and agility, making traditional military tactics ineffective. The Xiong Wall’s construction was a response to these challenges, representing the beginning of a more systematic approach to defense and warfare in ancient China.",
+        ],
+        images: [
+          "https://framerusercontent.com/images/ufF9BN2E92sB3FiFkvM4H78c3KQ.jpg",
+        ],
+      },
+      {
+        heading: "From Ancient Protection to Modern Preservation",
+        paragraphs: [
+          "The Xiong Wall, a colossal defensive structure built to protect ancient China from northern invasions, is an enduring testament to the strength and ingenuity of early Chinese civilizations. Stretching over thousands of kilometers, it once served as a vital line of defense against the Xiongnu and other nomadic tribes. Today, the remnants of this magnificent wall stand as a powerful symbol of China’s military history and its cultural heritage. In this blog, we will explore the history, construction, and modern preservation efforts of the Xiong Wall.",
+          "The origins of the Xiong Wall can be traced back to the early days of the Qin Dynasty, which saw the unification of the various warring states that had existed in China for centuries. Faced with the constant threat of invasion from the Xiongnu, a nomadic group from the northern steppes, the Qin Emperor decided to construct a massive barrier to defend the borders of the newly unified empire. The wall’s design and construction evolved over the centuries, with subsequent dynasties, including the Han and Tang, expanding and reinforcing it to meet the changing needs of defense. By the time of the Han Dynasty, the Xiong Wall had become a vast network of fortifications that stretched from the eastern coast to the western deserts, marking the outermost limits of Chinese civilization.",
+        ],
+      },
     ],
   },
   {
     slug: "hideaway",
     title: "Hideaway",
     date: "April 11, 2023",
+    shortDate: "APR 11, 2023",
+    author: "Lee Clinton",
+    readTime: "10 Mins",
+    category: "Web Design",
     image: "https://framerusercontent.com/images/clZw3cNkKiFwbuesq75z0b9dkwU.jpg",
+    heroImage: "https://framerusercontent.com/images/Pqvnd0AtTkERWhgIC4HYIks6EU.jpg",
     alt: "Classic Cars",
     summary:
-      "A visual study of vintage automotive silhouettes, analog craftsmanship, and timeless industrial design.",
-    content: [
-      "Classic automobiles carry a sculptural honesty that still inspires contemporary product design—clean proportions, tactile controls, and unmistakable stance.",
-      "Hideaway documents restored icons in quiet coastal light, pairing archival typography with generous framing.",
+      "Where style meets practicality for modern living. This innovative design maximizes space while keeping your vehicles discreetly tucked away. Explore how a Hideaway Garage can transform your home’s aesthetics and functionality.",
+    sections: [
+      {
+        heading: "Hideaway Garages That Redefine Space and Style",
+        paragraphs: [
+          "In today's fast-paced urban environment, maximizing space without sacrificing style has become a key consideration for homeowners and architects alike. One of the most innovative solutions to this challenge is the Hideaway Garage, a design that combines practicality with modern aesthetics. The concept of a Hideaway Garage is not just about storing vehicles; it’s about creating a seamless integration with the rest of the home, making the garage almost invisible when not in use.",
+          "The Hideaway Garage is typically designed to be concealed behind large, retractable doors or hidden within a multi-functional space. These garages can be installed within basements, behind walls, or even integrated into the landscape. In many cases, they operate on a system of automated doors or lifts, allowing the garage to slide open when needed and disappear when not. This type of garage is especially popular in areas where space is limited and maintaining the visual appeal of the property is crucial.",
+        ],
+        images: [
+          "https://framerusercontent.com/images/hA6KwYYsVEaMx6xUNOx7KogVQr8.jpg",
+          "https://framerusercontent.com/images/QqC8eywqMrAjBLrnRudlbvHldvA.jpg",
+        ],
+      },
+      {
+        heading: "Hideaway Can Maximize Your Property’s Potential",
+        paragraphs: [
+          "When it comes to maximizing a property’s potential, few solutions are as ingenious as the Hideaway Garage. As urban spaces become more congested and land prices soar, homeowners and designers are increasingly looking for ways to make the most out of limited square footage. A Hideaway Garage offers a versatile solution by allowing you to store your vehicle in a way that preserves precious living space and adds a layer of sophistication to your home’s design.",
+          "One of the primary advantages of a Hideaway Garage is its ability to blend into the home seamlessly. These garages can be designed to disappear into the background, making them perfect for homeowners who value minimalism or want to keep the external appearance of their home clean and uncluttered. For example, a retractable garage door that doubles as a sleek, modern wall when closed can hide the garage without compromising the look of the property. This makes the garage less of an eyesore and more of a hidden treasure.",
+        ],
+        images: [
+          "https://framerusercontent.com/images/rQ9VTY8GkkFbIcUti2QgAX824g.jpg",
+        ],
+      },
+      {
+        heading: "The Secret to a Clutter-Free Home and Secure Parking",
+        paragraphs: [
+          "If you’re tired of cluttered driveways and unsightly garage doors dominating the front of your home, a Hideaway Garage might be the perfect solution. This cutting-edge design offers homeowners a chance to hide their vehicles out of sight, creating a cleaner, more organized exterior. Whether you live in a busy city or a quiet suburban neighborhood, Hideaway Garages can be the answer to a stylish, functional, and secure parking solution that doesn’t disrupt the harmony of your home.",
+          "At the heart of the Hideaway Garage’s appeal is its ability to eliminate the unsightly presence of traditional garages. Instead of a bulky structure taking up space in your driveway or front yard, a Hideaway Garage can be integrated into your home’s architecture in a way that enhances its overall appearance. Automated lifts, retractable doors, or cleverly designed walls ensure that your garage is only visible when you need it, offering a clean and tidy exterior when the garage is closed.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "lighting-night-exteriors",
+    title: "Lighting Night Exteriors",
+    date: "February 18, 2025",
+    shortDate: "FEB 18, 2025",
+    author: "Klyro Studio",
+    readTime: "5 Mins",
+    category: "Cinematography",
+    image: "https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=85",
+    heroImage: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1600&q=85",
+    alt: "Cinema camera rig on a night exterior film set",
+    summary:
+      "How Klyro uses wet asphalt, practical sodium-vapor lights, and negative fill to sculpt depth in nocturnal commercial shoots.",
+    sections: [
+      {
+        heading: "Sculpting Darkness on Location",
+        paragraphs: [
+          "Shooting at night is less about adding light and more about controlling where darkness lives. On our recent shoot for Aether Motors, we relied on wet streets to double our practical light sources.",
+          "By pairing Cooke Anamorphic/i primes with subtle 1/8 Black Pro-Mist filtration, harsh LED streetlights softened into cinematic blooms without washing out the car's body lines.",
+        ],
+        callout: "Read more cinematography breakdowns on Klyro Journal",
+        images: [
+          "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=85",
+          "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1200&q=85",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "medium-format-campaigns",
+    title: "Medium Format Campaigns",
+    date: "January 29, 2025",
+    shortDate: "JAN 29, 2025",
+    author: "Klyro Studio",
+    readTime: "4 Mins",
+    category: "Photography",
+    image: "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1200&q=85",
+    heroImage: "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1600&q=85",
+    alt: "Medium format camera lens in studio lighting",
+    summary:
+      "Exploring tonal roll-off, shallow depth compression, and why 100MP medium format remains our go-to for editorial portraits.",
+    sections: [
+      {
+        heading: "Beyond Megapixels: Tonal Roll-Off",
+        paragraphs: [
+          "Resolution is only half the story. The real magic of medium format lies in how smoothly highlights transition into shadows—giving skin tones a three-dimensional presence.",
+          "In our studio sessions, pairing Hasselblad optics with Profoto hard reflectors lets us carve architectural silhouettes with zero digital harshness.",
+        ],
+        images: [
+          "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=85",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "hybrid-16mm-8k-workflow",
+    title: "16mm & 8K Hybrid Workflow",
+    date: "December 12, 2024",
+    shortDate: "DEC 12, 2024",
+    author: "Klyro Studio",
+    readTime: "6 Mins",
+    category: "Post-Production",
+    image: "https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1200&q=85",
+    heroImage: "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1600&q=85",
+    alt: "Film reel and cinema projector beam in dark room",
+    summary:
+      "A breakdown of our hybrid workflow combining Kodak Vision3 500T scans with RED V-Raptor footage in DaVinci Resolve.",
+    sections: [
+      {
+        heading: "Analog Texture Meets Digital Precision",
+        paragraphs: [
+          "Mixing analog 16mm grain with razor-sharp 8K digital creates an immediate emotional contrast—perfect for separating intimate backstage moments from explosive stage performances.",
+          "In DaVinci Resolve, we match film-scan halation curves to our digital B-cam so every cut feels cohesive on the big screen.",
+        ],
+        images: [
+          "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1200&q=85",
+        ],
+      },
     ],
   },
 ];

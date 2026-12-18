@@ -221,14 +221,14 @@ export function AboutScrollShowcase() {
         >
           MORE ABOUT
           <br />
-          GREYOLA©
+          KLYRO©
         </h2>
       </div>
 
       <div className="relative z-10 mx-auto mt-40 w-full max-w-[504px] overflow-hidden rounded-2xl bg-[#161616] sm:mt-56">
         <img
-          src="https://framerusercontent.com/images/fgWEhtkY7w3HZA3XVtRwhpYRquM.jpg"
-          alt="Greyola About Portrait"
+          src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1200&q=85"
+          alt="Klyro Studio Camera Gear"
           className="h-[520px] sm:h-[620px] w-full object-cover"
         />
       </div>

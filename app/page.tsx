@@ -35,7 +35,7 @@ export default function Home() {
           <svg
             viewBox="0 0 1420 318"
             className="w-full h-auto overflow-visible select-none"
-            aria-label="GREYO"
+            aria-label="KLYRO"
           >
             <foreignObject width="100%" height="100%" style={{ overflow: "visible" }}>
               <div className="flex h-full w-full items-center justify-center">
@@ -47,7 +47,7 @@ export default function Home() {
                     letterSpacing: "-4px",
                   }}
                 >
-                  GREYO
+                  KLYRO
                 </h1>
               </div>
             </foreignObject>
@@ -82,10 +82,10 @@ export default function Home() {
               <div className="flex flex-col items-center text-center">
                 <BadgeCheck className="mb-3 h-7 w-7 text-[#009dff]" strokeWidth={1.8} />
                 <p className="font-display text-[12px] font-medium uppercase leading-[15px] tracking-[0.8px] text-white">
-                  DIGITAL DESIGNER
+                  FILM PRODUCTION
                 </p>
                 <p className="font-display mt-0.5 text-[12px] font-medium uppercase leading-[15px] tracking-[0.8px] text-white/60">
-                  + FRAMER DEVELOPER
+                  + PHOTOGRAPHY STUDIO
                 </p>
               </div>
             </div>
@@ -94,9 +94,9 @@ export default function Home() {
           {/* Hero Parallax Portrait */}
           <div className="mt-8 sm:mt-10 overflow-hidden rounded-2xl border border-white/[0.08] bg-[#161616]">
             <img
-              src="https://framerusercontent.com/images/QDcJB2OLe3UAxM2RM7hyw8eeCo.jpg"
-              alt="Greyola Finn Portrait"
-              className="h-[480px] sm:h-[660px] lg:h-[820px] w-full object-cover object-[50%_24%]"
+              src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1800&q=85"
+              alt="Klyro Film Production Studio"
+              className="h-[480px] sm:h-[660px] lg:h-[820px] w-full object-cover object-center"
             />
           </div>
         </section>
